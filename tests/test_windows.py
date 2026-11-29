@@ -133,3 +133,41 @@ def test_window_controls_example_constructs_with_fixed_policy():
     app = example["build_app"]()
     assert app.resizable is False and app.theme.preset == "macos"
     assert (app.width, app.height) == (560, 360)
+
+
+def test_application_direction_validates_and_coalesces_runtime_updates():
+    assert Application().direction == "auto"
+    with pytest.raises(ValueError, match="direction"):
+        Application(direction="vertical")
+
+    async def scenario():
+        app = Application(direction="rtl")
+        bridge = mounted(app)
+        bridge.set_direction = lambda direction: bridge.calls.append(("direction", direction))
+
+        with app.batch():
+            app.direction = "auto"
+            app.direction = "ltr"
+        assert app.direction == "ltr"
+        assert bridge.calls == [("direction", "ltr")]
+
+        with pytest.raises(ValueError, match="direction"):
+            app.direction = "invalid"
+        with pytest.raises(RuntimeError, match="callback loop"):
+            await asyncio.to_thread(setattr, app, "direction", "rtl")
+        assert app.direction == "ltr"
+
+    asyncio.run(scenario())
+
+
+def test_bridge_rejects_invalid_direction_before_start_or_queue():
+    Bridge = pytest.importorskip("gpyui._core").Bridge
+    bridge = Bridge("[]")
+    try:
+        with pytest.raises(ValueError, match="direction"):
+            bridge.run("Invalid", 480, 300, direction="vertical")
+        with pytest.raises(ValueError, match="direction"):
+            bridge.set_direction("vertical")
+        bridge.set_direction("rtl")
+    finally:
+        bridge.finish()

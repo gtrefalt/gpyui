@@ -21,6 +21,14 @@ if TYPE_CHECKING:
     from .widgets import KitControl
 
 
+def _validate_direction(value: str) -> str:
+    if not isinstance(value, str):
+        raise TypeError("direction requires str")
+    if value not in ("auto", "ltr", "rtl"):
+        raise ValueError("direction requires auto, ltr or rtl")
+    return value
+
+
 class ApplicationClosedError(RuntimeError):
     """The native application has closed or has not started."""
 
@@ -47,6 +55,7 @@ class Application:
         position: tuple[float, float] | None = None,
         window_state: str = "normal",
         theme: str | Theme = "light",
+        direction: str = "auto",
         commands: Iterable[Command] = (),
         menus: Iterable[Menu] = (),
         on_start: Callable[..., Any] | None = None,
@@ -56,6 +65,8 @@ class Application:
             raise TypeError("title requires str")
         self._theme = _resolve_theme(theme)
         self._theme_dirty = False
+        self._direction = _validate_direction(direction)
+        self._direction_dirty = False
         self._window_options = _WindowOptions(
             resizable, minimizable, movable, min_width, min_height, position, window_state
         )
@@ -196,6 +207,23 @@ class Application:
         self._theme = resolved
         if self._phase != "new":
             self._theme_dirty = True
+            self._schedule_flush()
+
+    @property
+    def direction(self) -> str:
+        """Requested app direction. 'auto' follows the system locale."""
+        return self._direction
+
+    @direction.setter
+    def direction(self, value: str) -> None:
+        value = _validate_direction(value)
+        if self._phase != "new":
+            self._check_mutation()
+        if value == self._direction:
+            return
+        self._direction = value
+        if self._phase != "new":
+            self._direction_dirty = True
             self._schedule_flush()
 
     @property
@@ -379,6 +407,9 @@ class Application:
     def update(self) -> None:
         """Submit coalesced properties and children. Await snapshot() to observe applied state."""
         self._check_mutation()
+        if self._direction_dirty:
+            self._bridge.set_direction(self._direction)
+            self._direction_dirty = False
         if self._theme_dirty:
             self._bridge.set_theme(json.dumps(self._theme._spec()))
             self._theme_dirty = False
@@ -657,6 +688,7 @@ class Application:
                 self._theme.mode,
                 json.dumps(self._theme._spec()),
                 json.dumps(asdict(self._window_options)),
+                self.direction,
             )
         finally:
             self._bridge.finish()

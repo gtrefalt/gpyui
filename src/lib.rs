@@ -1,6 +1,7 @@
 mod bridge;
 mod commands;
 mod diff;
+mod direction;
 mod grid_layout;
 mod images;
 mod kit;

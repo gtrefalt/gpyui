@@ -142,7 +142,7 @@ These are real gaps, not aliases to generic containers:
 | Existing families | Button/Avatar groups, image avatars, richer navigation/accordion items, date ranges/disabled-date rules, range sliders, controlled Popover/HoverCard lifecycle and complete builder options; Dialog/Sheet already expose open/close |
 | `input::editor`, `highlighter`, `history` | Language/LSP/completion providers, diagnostics, search/decorations and explicit undo/redo commands; editing/history already run natively |
 | Scroll, layout and styles | Horizontal/bidirectional scrolling, scroll handles, full grid/wrap/per-edge/max-size styling and broader native layout options |
-| Focus, accessibility and locale | General control focus/tab-order APIs, accessibility label/role overrides and Kit locale selection; native component defaults already provide interaction behavior |
+| Focus, accessibility and locale | General control focus/tab-order APIs, accessibility label/role overrides and Kit locale selection. Unreleased builds expose [application-wide layout direction](reference/application.md#layout-direction) |
 | Notifications | Custom content/actions and fuller lifecycle/configuration; message/title/variant notifications are implemented |
 | `diff` | Annotation and decoration models, conflict-resolution APIs and programmatic navigation |
 | `grid_layout` | Responsive reflow and custom drag and resize handles |

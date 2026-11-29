@@ -700,6 +700,7 @@ impl NativeView {
                 crate::theme::apply(*config, cx);
                 cx.notify();
             }
+            Command::Direction(direction) => direction.apply(cx),
             Command::ThemeSnapshot(token) => {
                 if !self.transport.emit(json!({"event":"theme_snapshot", "token":token, "theme":crate::theme::snapshot(cx)})) {
                     cx.quit();
@@ -719,7 +720,7 @@ impl NativeView {
                     W::ToggleMaximized if self.window_state.config.resizable => window.zoom_window(),
                     W::ToggleFullscreen => window.toggle_fullscreen(),
                     W::Snapshot(token) if !self.transport.emit(json!({"event":"window_snapshot", "token":token,
-                        "window":self.window_state.snapshot(window)})) => { cx.quit(); },
+                        "window":self.window_state.snapshot(window, cx)})) => { cx.quit(); },
                     _ => {},
                 }
             }

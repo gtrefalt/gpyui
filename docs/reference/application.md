@@ -25,6 +25,7 @@ app.run()
 | `position` | `None` | Centered or `(x, y)` screen coordinates |
 | `window_state` | `"normal"` | Initial normal, maximized or fullscreen state |
 | `theme` | `"light"` | Theme object, preset name, or `light`/`dark` |
+| `direction` | `"auto"` | System locale, or explicit `"ltr"` or `"rtl"` |
 | `commands` | `()` | Explicit Command registration, including shortcut-only actions |
 | `menus` | `()` | Menu roots; macOS system bar or Kit in-window bar |
 | `on_start` | `None` | Zero/one-argument sync/async tracked startup callback |
@@ -74,6 +75,32 @@ and editing state. `await window_snapshot()` reads actual native content size,
 position, configured capability flags/minimums and fullscreen/maximized flags.
 Desktop transitions may complete after the snapshot command. See
 [native window controls](../guide/windows.md) for complete platform contracts.
+
+## Layout direction
+
+`Application(direction="rtl")` starts a right-to-left interface. `app.direction`
+returns the requested setting. Assign `"ltr"`, `"rtl"`, or `"auto"` before
+startup or from a running callback. `"auto"` follows the system locale.
+`await app.window_snapshot()` reports the applied direction as `"ltr"` or `"rtl"`.
+
+```python
+from gpyui import Application, Button, Column, Row, TextInput
+
+app = Application(title="نمونه", direction="rtl", width=480, height=240)
+with app, Column():
+    TextInput("سلام دنیا", placeholder="نام")
+    with Row():
+        Button("راست به چپ", on_click=lambda: setattr(app, "direction", "rtl"))
+        Button("Left to right", on_click=lambda: setattr(app, "direction", "ltr"))
+app.run()
+```
+
+Rows place their first child at the start edge. In a column, `align="start"`
+and `align="end"` follow the direction. Text and controls such as menus,
+buttons, selectors and tables use GPUI Kit's direction-aware behavior.
+Direction changes retain native control identities and editing state. Grid
+coordinates and absolute window positions retain their physical meaning.
+The OS controls the platform menu bar.
 
 ## Theme
 

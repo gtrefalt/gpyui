@@ -92,3 +92,56 @@ def test_window_geometry_policy_live_title_resize_caret_and_undo(tmp_path, resiz
         if process.poll() is None:
             process.terminate()
             process.wait(timeout=5)
+
+
+def test_layout_direction_mirrors_rows_and_retains_focused_editor(tmp_path):
+    with (tmp_path / "direction.log").open("w+") as log:
+        process = subprocess.Popen(
+            [sys.executable, str(Path(__file__).with_name("native_direction.py")), str(tmp_path)],
+            stdout=log,
+            stderr=subprocess.STDOUT,
+        )
+
+        def read(name):
+            return wait_file(tmp_path / f"{name}.json", process)
+
+        def command(name):
+            path = tmp_path / "command.tmp"
+            path.write_text(json.dumps(name))
+            path.replace(tmp_path / "command.json")
+            return read(name)
+
+        try:
+            assert read("ready")["direction"] == "rtl"
+            window = xdo("search", "--onlyvisible", "--name", "^gpyui bidi regression$").splitlines()[-1]
+            xdo("windowfocus", "--sync", window)
+            time.sleep(0.2)
+            xdo("mousemove", "--window", window, 530, 40, "click", 1)
+            assert read("first") == "rtl"
+            xdo("mousemove", "--window", window, 530, 128, "click", 1)
+            assert read("start-edge") == "rtl"
+
+            xdo("mousemove", "--window", window, 520, 84, "click", 1)
+            xdo("key", "ctrl+a")
+            xdo("type", "H")
+            assert command("ltr") == {"direction": "ltr", "text": "H"}
+            # Undo goes to the same focused editor after the layout switch.
+            xdo("key", "ctrl+z")
+            assert command("after-undo") == {"direction": "ltr", "text": "سلام"}
+
+            (tmp_path / "first.json").unlink()
+            xdo("mousemove", "--window", window, 70, 40, "click", 1)
+            assert read("first") == "ltr"
+            (tmp_path / "start-edge.json").unlink()
+            xdo("mousemove", "--window", window, 70, 128, "click", 1)
+            assert read("start-edge") == "ltr"
+            close_window(window)
+            assert process.wait(timeout=10) == 0
+        except BaseException:
+            log.seek(0)
+            print(log.read())
+            raise
+        finally:
+            if process.poll() is None:
+                process.terminate()
+                process.wait(timeout=5)
