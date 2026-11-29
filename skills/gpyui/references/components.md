@@ -10,7 +10,7 @@ See [composition](composition.md), [state/events](state-and-events.md) and [styl
 
 | Family | Python controls |
 | --- | --- |
-| [Layout](components/layout.md) | Column, Row, Container, Scroll, GroupBox, Toolbar, StatusBar, Resizable |
+| [Layout](components/layout.md) | Column, Row, Container, Scroll, GroupBox, Toolbar, StatusBar, Resizable, GridLayout, GridItem |
 | [Text and buttons](components/text-and-buttons.md) | Label, Button, DropdownMenu, CommandPalette, Link, Clipboard, Icon, Kbd, Separator |
 | [Forms](components/forms.md) | Form, Field |
 | [Inputs](components/inputs.md) | TextInput, TextArea, NumberInput, OtpInput, Editor |
@@ -20,6 +20,6 @@ See [composition](composition.md), [state/events](state-and-events.md) and [styl
 | [Charts](components/charts.md) | LineChart, AreaChart, BarChart, PieChart, CandlestickChart |
 | [Date, time and color](components/date-time-and-color.md) | Calendar, DatePicker, TimeField, ColorPicker |
 | [Feedback](components/feedback.md) | Progress, ProgressCircle, Spinner, Skeleton, Shimmer, Alert, Empty |
-| [Content](components/content.md) | Tag, Badge, Avatar, Image, Markdown, Html, Bubble, Message, Marker, Attachment |
+| [Content](components/content.md) | Tag, Badge, Avatar, Image, Diff, Markdown, Html, Bubble, Message, Marker, Attachment |
 | [Disclosure](components/disclosure.md) | Collapsible, Accordion, Carousel |
 | [Overlays](components/overlays.md) | Tooltip, Popover, HoverCard, Dialog, Sheet |

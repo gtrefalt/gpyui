@@ -83,4 +83,24 @@ Native draggable boundaries between panes.
 
 </div>
 
+<div class="component-card" markdown>
+
+[![Native GridLayout component](../../screenshots/components/grid-layout.png?v=77b6f6241471)](../grid-layout.md)
+
+**[GridLayout](../grid-layout.md)**
+
+Draggable dashboard panels with a restorable arrangement.
+
+</div>
+
+<div class="component-card" markdown>
+
+[![Native GridItem component](../../screenshots/components/grid-item.png?v=676b6629ec9e)](../grid-item.md)
+
+**[GridItem](../grid-item.md)**
+
+A keyed panel that holds existing Python controls.
+
+</div>
+
 </div>

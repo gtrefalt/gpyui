@@ -293,3 +293,29 @@ def test_invalid_menu_and_command_identity_do_not_commit_schema():
         )
     bridge.submit(json.dumps([{"id": command.id, "property": "enabled", "value": False}]))
     bridge.finish()
+
+
+def test_grid_and_diff_validate_native_contracts():
+    from gpyui import Diff, GridArea, GridItem, GridLayout
+
+    area = GridArea("notes", col=1, col_span=2)
+    grid = GridLayout([area], columns=4, children=[GridItem("notes")])
+    saved = json.loads(json.dumps(grid.value))
+    grid.value = saved
+    assert grid.value == saved
+    with pytest.raises(ValueError, match="column count"):
+        grid.value = [GridArea("notes", col=3, col_span=2)]
+    with pytest.raises(ValueError, match="unique"):
+        grid.add(GridItem("notes"))
+    assert grid.value == saved
+
+    spec = grid._spec()
+    spec["props"]["value"][0]["col_span"] = 0
+    with pytest.raises(ValueError, match="grid_layout"):
+        Bridge(json.dumps([spec]))
+
+    diff = Diff("--- a/f.txt\n+++ b/f.txt\n@@ -1 +1 @@\n-old\n+new\n")
+    bridge = Bridge(json.dumps([diff._spec()]))
+    bridge.finish()
+    with pytest.raises(ValueError, match="invalid unified diff"):
+        Bridge(json.dumps([Diff("--- a/f.txt\n+++ b/f.txt\n@@ -1 +1 @@\n-invalid")._spec()]))

@@ -45,6 +45,16 @@ Full-color images decoded, cached and rendered natively.
 
 <div class="component-card" markdown>
 
+[![Native Diff component](../../screenshots/components/diff.png?v=40ad81529234)](../diff.md)
+
+**[Diff](../diff.md)**
+
+Native virtualized viewer for unified patches and source files.
+
+</div>
+
+<div class="component-card" markdown>
+
 [![Native Markdown component](../../screenshots/components/markdown.png?v=0f21955f2b96)](../markdown.md)
 
 **[Markdown](../markdown.md)**

@@ -37,6 +37,8 @@ nav = [
     { "Toolbar" = "components/toolbar.md" },
     { "StatusBar" = "components/status-bar.md" },
     { "Resizable" = "components/resizable.md" },
+    { "GridLayout" = "components/grid-layout.md" },
+    { "GridItem" = "components/grid-item.md" },
   ] },
   { "Text and buttons" = [
     { "Overview" = "components/text-and-buttons/index.md" },
@@ -122,6 +124,7 @@ nav = [
     { "Badge" = "components/badge.md" },
     { "Avatar" = "components/avatar.md" },
     { "Image" = "components/image.md" },
+    { "Diff" = "components/diff.md" },
     { "Markdown" = "components/markdown.md" },
     { "Html" = "components/html.md" },
     { "Bubble" = "components/bubble.md" },

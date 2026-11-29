@@ -1,7 +1,7 @@
 # Component coverage and Python API
 
 The goal remains full GPUI Kit access from Python. The library exposes
-**77 controls**, reusable command/menu models and native notifications through
+**80 controls**, reusable command/menu models and native notifications through
 `Application.notify`. Layout helpers use GPUI directly; the themed component
 wrappers construct actual Kit components. There are no placeholder classes for
 unimplemented Kit families.
@@ -16,16 +16,13 @@ Python: [workspace](https://github.com/gtrefalt/gpyui/blob/main/examples/workspa
 
 **gpyui 0.7.0** targets **Kit 0.11.0 / GPUI 0.3.14** at
 [`e97fe438`](https://github.com/longbridge/gpui-kit/commit/e97fe438129c5e4ccab504f2e6fafd9a4e396bba).
-The coverage table below describes the **gpyui 0.6.1** Python API and its
-released upstream source references. Kit 0.11.0 includes GridLayout, which
-still requires Python bindings.
+GridLayout, GridItem and Diff are unreleased Python bindings targeting 0.7.0.
+The earlier entries in the coverage table link to their original 0.6.1 source baseline.
 
 Version 0.6.1 includes Image, expanded window controls,
 exact macOS Classic themes, keyed tables, richer inputs, MultiSelect and
 CommandPalette. These additions require version 0.6.1 or later.
-Verify the installed version before using those APIs. The 77-control count
-includes Image, MultiSelect and CommandPalette and is not a percentage of upstream parity: Rust and Python
-divide component families differently.
+Verify the installed version before using those APIs. The catalog counts Python controls. Rust and Python group their component families differently.
 
 Version 0.6.1 pins **GPUI Kit 0.7.1 / GPUI 0.3.8** at
 [`c1bda59e67f46266991a230ae94f749af496af2a`](https://github.com/longbridge/gpui-kit/commit/c1bda59e67f46266991a230ae94f749af496af2a).
@@ -61,6 +58,8 @@ blocks. `Row`, `Container` and `Scroll` also accept a positional children list.
 | [Tag](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/tag.rs), [Badge](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/badge.rs), [Avatar](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/avatar/avatar.rs), icons | `Tag`, `Badge`, `Avatar`, `Icon`, `Kbd`, `Separator` | Semantic tag variants, count badges, initials, bundled Lucide icons, keystrokes, separators |
 | [Alert](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/alert.rs), [Empty](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/empty.rs), [DescriptionList](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/description_list.rs) | `Alert`, `Empty`, `DescriptionList` | Text/variants and label/value pairs |
 | [Accordion](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/accordion.rs), [Collapsible](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/collapsible.rs), [Carousel](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/carousel/mod.rs), [Resizable](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/resizable.rs) | `Accordion`, `Collapsible`, `Carousel`, `Resizable` | Disclosure, native slide selection, native resize state and resize events |
+| [Grid layout](components/grid-layout.md) | `GridLayout`, `GridItem` | Native move/resize and keyboard interaction, stable keys, JSON-compatible layout snapshots and restoration |
+| [Diff](components/diff.md) | `Diff` | Native virtualized patch/source viewer, split and unified presentation, folding options and selection events |
 | [Dialog](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/dialog/dialog.rs), [Sheet](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/sheet.rs), [Notification](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/notification.rs) | `Dialog`, `Sheet`, `app.notify(...)` | Python contents, queued native open/close, native dismissal mirrored to value; one dialog and one sheet per window |
 | [Tooltip](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/tooltip.rs), [Popover](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/popover.rs), [HoverCard](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/hover_card.rs), [Clipboard](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/clipboard.rs) | `Tooltip`, `Popover`, `HoverCard`, `Clipboard` | Native hover/popup/copy behavior and Python-composed popup contents |
 | [Message](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/message.rs), [Bubble](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/bubble.rs), [Marker](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/marker.rs), [Attachment](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/attachment.rs), [Text](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/component/src/text/compat.rs) | `Message`, `Bubble`, `Marker`, `Attachment`, `Markdown`, `Html` | Native content presentation and rich text selection |
@@ -68,7 +67,7 @@ blocks. `Row`, `Container` and `Scroll` also accept a positional children list.
 ## Commands and menu coverage (0.3.0)
 
 `Command`, `Menu` and `MenuSeparator` are application-owned models in addition to
-77 layout controls. `DropdownMenu`, `Control.context_menu(...)` and application
+80 layout controls. `DropdownMenu`, `Control.context_menu(...)` and application
 menus use Kit's real menu builders. Commands provide shared enabled/checked
 state, async callbacks and platform-aware shortcuts. macOS uses system application
 menus, Windows/Linux use Kit AppMenuBar; OS-native context menus fall back to
@@ -114,7 +113,7 @@ success, warning, info and transparent.
 
 ## Theme coverage (0.4.0)
 
-Theme is an immutable application model, separate from the 77 controls. Native
+Theme is an immutable application model, separate from the 80 controls. Native
 macOS/Windows and shadcn Zinc/Blue presets support light/dark modes, semantic color
 overrides, radii, fonts and shadows. Runtime switching preserves native editors;
 awaited theme snapshots verify Kit and Base values. Custom title bars and window
@@ -145,7 +144,9 @@ These are real gaps, not aliases to generic containers:
 | Scroll, layout and styles | Horizontal/bidirectional scrolling, scroll handles, full grid/wrap/per-edge/max-size styling and broader native layout options |
 | Focus, accessibility and locale | General control focus/tab-order APIs, accessibility label/role overrides and Kit locale selection; native component defaults already provide interaction behavior |
 | Notifications | Custom content/actions and fuller lifecycle/configuration; message/title/variant notifications are implemented |
-| `diff`, `speech` | Python state/models/events and native component wrappers; the upstream modules are now in the pin, but neither has a Python API |
+| `diff` | Annotation and decoration models, conflict-resolution APIs and programmatic navigation |
+| `grid_layout` | Responsive reflow and custom drag and resize handles |
+| `speech` | Python state/models/events and native component wrappers |
 
 Next: native List virtualization and stable item keys, richer selection metadata,
 custom table cells and async data providers. Docking and multiwindow follow.
@@ -161,8 +162,8 @@ a native virtualized patch/source/conflict viewer, and
 [Speech](https://github.com/longbridge/gpui-kit/blob/c1bda59e/website/component/speech.md),
 experimental dictation state, button and waveform components. Default microphone
 and system recognition support requires upstream's optional `speech` feature
-and depends on the platform. Neither family is bound in Python, and gpyui does
-not enable the `speech` feature. The optional GPUI Fast backend is available
+and depends on the platform. The Python Diff binding supports patches and unchanged
+source files. Speech bindings and the optional `speech` feature remain pending. The optional GPUI Fast backend is available
 upstream but is not enabled by gpyui; the standard GPUI backend remains selected.
 
 Upstream input/IME/completion/streamed-text fixes are included by the upgrade.
