@@ -3,9 +3,10 @@
 gpyui is a published native desktop Python library. The initial source inspection
 was completed on 2026-10-01; the current API includes 77 controls and the release
 version is 0.6.1, including Image, expanded window controls, exact macOS Classic
-themes, richer tables/inputs and command search. The backend pins
-GPUI Kit 0.7.1 / GPUI 0.3.8. See
-[coverage and remaining APIs](component-coverage.md) for the source-reviewed
+themes, richer tables/inputs and command search. The released backend pins
+GPUI Kit 0.7.1 / GPUI 0.3.8. Version 0.7.0 targets Kit 0.11.0 / GPUI 0.3.14.
+See [upstream-lock.json](upstream-lock.json) for the exact pins.
+See [coverage and remaining APIs](component-coverage.md) for the source-reviewed
 baseline, release distinction and roadmap. The first-milestone analysis below
 records the bridge's original design decisions.
 
@@ -177,16 +178,15 @@ The original investigation compared four repositories. The current backend
 snapshot and comparison revisions are recorded in
 [upstream-lock.json](upstream-lock.json).
 
-* GPUI Kit: `c1bda59e67f46266991a230ae94f749af496af2a` (0.7.1).
-* Zed/GPUI: `279fe070bb389b79652e52065b2f001edcc0b11b`.
+* GPUI Kit: `e97fe438129c5e4ccab504f2e6fafd9a4e396bba` (0.11.0).
+* Zed/GPUI: `f126950f9d3b62666f97437ae5d4ccac2272c4db`.
 * NiceGUI: `d0323a34fd87c51323e4fda60f6805d6fe8e329d`.
 * Flet: `0ec63ca849386be77831241f21b82a0cc8c13942`.
 
-Zed was initially cloned at `95cd535a5fad96d649513f96c5784ceefd379e47`.
-GPUI Kit's workspace manifest pins the `gpui-pre-*` family to **exactly 0.3.8**.
+GPUI Kit's workspace manifest pins the `gpui-pre-*` family to **exactly 0.3.14**.
 The downloaded GPUI manifest's `[package.metadata.gpui-pre]` identifies the Zed
-revision above as the source of the current snapshot. The 0.6.1 backend
-upgrade also aligns `gpui-pre-reqwest-client` to 0.3.8. Do not add a second,
+revision above as the snapshot source. The matching HTTP client uses the same
+snapshot. Do not add a second,
 git-head GPUI dependency: its types
 would differ from Kit's. Depend on the pinned `gpui-kit` git revision and use its
 facade. `Cargo.lock` pins registry versions, checksums, and git sources; the Rust

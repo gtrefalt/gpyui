@@ -143,6 +143,10 @@ def test_native_examples_and_python_order(tmp_path, mode, theme):
                             n.get("type") == kind and n.get("value") is False for n in s.values()
                         ),
                     )
+                    if kind == "dialog":
+                        # Kit 0.11 reports dismissal before the 250 ms exit animation ends.
+                        # The sheet trigger lies under the leaving dialog surface.
+                        time.sleep(0.3)
             time.sleep(0.4)
             if shutil.which("import"):
                 subprocess.run(

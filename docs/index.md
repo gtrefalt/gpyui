@@ -51,8 +51,8 @@ Python example. The documentation search indexes all component names.
     gpyui is in early development with 77 controls on `main` and native notifications.
     Version 0.6.1 includes Image, expanded window controls, exact macOS Classic
     themes, keyed tables, richer inputs, MultiSelect and CommandPalette.
-    Basic catalog coverage does not imply full Kit parity. The backend uses
-    Kit 0.7.1 / GPUI 0.3.8.
+    Version 0.7.0 updates the native backend to Kit 0.11.0 / GPUI 0.3.14.
+    The Python catalog still covers a subset of the Kit APIs.
     Table uses native virtualization; List currently renders all items. Linux/X11 is
     tested, and macOS/Windows wheels have native smoke tests. One window and
     dynamic children and visibility are supported, preserving native editing state. The package is

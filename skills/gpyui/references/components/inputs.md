@@ -1,6 +1,6 @@
 # Inputs
 
-Generated Python API reference from the repository (manifest version 0.6.1).
+Generated Python API reference from the repository (manifest version 0.7.0).
 Follows the repository manifest; check [release status and coverage](../coverage.md) against your installed version.
 
 ## TextInput

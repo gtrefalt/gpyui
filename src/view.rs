@@ -283,7 +283,7 @@ impl NativeView {
                                     .iter()
                                     .position(|ix| *ix == p.ix("value"))
                                 {
-                                    state.set_selected_row(row, cx);
+                                    TableData::select_row(state, row, cx);
                                 }
                             });
                             subscriptions.push(cx.subscribe_in(
@@ -457,7 +457,7 @@ impl NativeView {
                             });
                             state.update(cx, |state, cx| {
                                 state.set_time(
-                                    chrono::NaiveTime::parse_from_str(&p.s("value"), "%H:%M:%S")
+                                    jiff::civil::Time::strptime("%H:%M:%S", p.s("value").as_str())
                                         .unwrap(),
                                     window,
                                     cx,
@@ -468,7 +468,11 @@ impl NativeView {
                                 window,
                                 move |view, _, event, _, cx| {
                                     let TimeFieldEvent::Change(time) = event;
-                                    view.change(id, json!(time.format("%H:%M:%S").to_string()), cx);
+                                    view.change(
+                                        id,
+                                        json!(time.strftime("%H:%M:%S").to_string()),
+                                        cx,
+                                    );
                                 },
                             ));
                             NativeState::Time(state)
@@ -838,11 +842,16 @@ impl NativeView {
             .retain(|id, _| retained.contains(id));
         for command in config.commands {
             if self.bound_actions.insert(command.id) && !command.shortcut.is_empty() {
-                cx.bind_keys([KeyBinding::new(
+                let binding = KeyBinding::load(
                     &command.shortcut,
-                    InvokeCommand { id: command.id },
-                    Some("Gpyui"),
-                )]);
+                    Box::new(InvokeCommand { id: command.id }),
+                    Some(Rc::new(KeyBindingContextPredicate::parse("Gpyui").unwrap())),
+                    false,
+                    None,
+                    cx,
+                )
+                .expect("validated command shortcut");
+                cx.bind_keys([binding]);
             }
             if !self.actions.borrow().contains_key(&command.id) {
                 self.menus_dirty = true;

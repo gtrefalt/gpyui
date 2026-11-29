@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+## 0.7.0
+
+- Upgrade to GPUI Kit 0.11.0 and GPUI 0.3.14, including the matching native
+  HTTP client used for image loading.
+- Pick up upstream fixes for editor and Markdown rendering, input method handling,
+  and keyboard focus. Preserve Python date and time strings, dynamic shortcuts,
+  and scrolling to reveal a programmatically selected table row.
+- The Python component catalog remains at 77 controls. GridLayout and Diff
+  bindings are planned for subsequent updates.
+
 ## 0.6.1 — 2026-10-07
 
 The 0.6.0 tag failed validation and was not published. This release includes its

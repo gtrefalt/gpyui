@@ -1,6 +1,6 @@
 THIRD-PARTY LICENSE NOTICES
 
-Generated from Cargo.lock SHA256 434d45c31744ae93edbc048ccfb018e3c4dabb0eb3555b8b5c6c29424d3e5402.
+Generated from Cargo.lock SHA256 0324043094933579770c361b00db7e0f202509bfc4679a4b4bf8b3fda7967758.
 This inventory includes build-time, optional and platform-specific packages in the lockfile.
 Their inclusion here does not imply every package is compiled into every wheel.
 License terms below apply to their respective components, not to gpyui authors' own code.
@@ -215,13 +215,6 @@ Source: https://github.com/smol-rs/async-channel
 Source archive: https://crates.io/api/v1/crates/async-channel/2.5.0/download
 License text IDs: a60eea8175145316, 23f18e03dc49df91
 
-async-compression 0.4.50
-Declared license: MIT OR Apache-2.0
-Authors: Wim Looman <wim@nemo157.com>, Allen Bui <fairingrey@gmail.com>
-Source: https://github.com/Nullus157/async-compression
-Source archive: https://crates.io/api/v1/crates/async-compression/0.4.50/download
-License text IDs: a60eea8175145316, 88d1e3160df48926
-
 async-executor 1.14.0
 Declared license: Apache-2.0 OR MIT
 Authors: Stjepan Glavina <stjepang@gmail.com>, John Nunley <dev@notgull.net>
@@ -291,13 +284,6 @@ Authors: David Tolnay <dtolnay@gmail.com>
 Source: https://github.com/dtolnay/async-trait
 Source archive: https://crates.io/api/v1/crates/async-trait/0.1.92/download
 License text IDs: 62c7a1e35f564068, 23f18e03dc49df91
-
-atomic 0.5.3
-Declared license: Apache-2.0/MIT
-Authors: Amanieu d'Antras <amanieu@gmail.com>
-Source: https://github.com/Amanieu/atomic-rs
-Source archive: https://crates.io/api/v1/crates/atomic/0.5.3/download
-License text IDs: a60eea8175145316, c9a75f18b9ab2927
 
 atomic-waker 1.1.2
 Declared license: Apache-2.0 OR MIT
@@ -397,18 +383,11 @@ Source: https://github.com/marshallpierce/rust-base64
 Source archive: https://crates.io/api/v1/crates/base64/0.23.1/download
 License text IDs: a60eea8175145316, ab499c75a0f0da8e
 
-bindgen 0.72.1
-Declared license: BSD-3-Clause
-Authors: Jyun-Yan You <jyyou.tw@gmail.com>, Emilio Cobos Álvarez <emilio@crisal.io>, Nick Fitzgerald <fitzgen@gmail.com>, The Servo project developers
-Source: https://github.com/rust-lang/rust-bindgen
-Source archive: https://crates.io/api/v1/crates/bindgen/0.72.1/download
-License text IDs: c23953d9deb0a331
-
-bit-set 0.9.1
+bit-set 0.10.0
 Declared license: Apache-2.0 OR MIT
 Authors: Alexis Beingessner <a.beingessner@gmail.com>
 Source: https://github.com/contain-rs/bit-set
-Source archive: https://crates.io/api/v1/crates/bit-set/0.9.1/download
+Source archive: https://crates.io/api/v1/crates/bit-set/0.10.0/download
 License text IDs: 8173d5c29b4f956d, 6b56ddc7cd80419e
 
 bit-vec 0.9.1
@@ -551,13 +530,6 @@ Source: https://github.com/tokio-rs/bytes
 Source archive: https://crates.io/api/v1/crates/bytes/1.12.1/download
 License text IDs: 45f522cacecb1023
 
-bzip2 0.6.1
-Declared license: MIT OR Apache-2.0
-Authors:
-Source: https://github.com/trifectatechfoundation/bzip2-rs
-Source archive: https://crates.io/api/v1/crates/bzip2/0.6.1/download
-License text IDs: a60eea8175145316, c8c6324cf2f0f076
-
 calloop 0.14.4
 Declared license: MIT
 Authors: Elinor Berger <elinor@safaradeg.net>
@@ -593,13 +565,6 @@ Source: https://github.com/rust-lang/cc-rs
 Source archive: https://crates.io/api/v1/crates/cc/1.5.1/download
 License text IDs: a60eea8175145316, 378f5840b258e277
 
-cexpr 0.6.0
-Declared license: Apache-2.0/MIT
-Authors: Jethro Beekman <jethro@jbeekman.nl>
-Source: https://github.com/jethrogb/rust-cexpr
-Source archive: https://crates.io/api/v1/crates/cexpr/0.6.0/download
-License text IDs: a60eea8175145316, d9771b8c6cf4426d
-
 cfg-if 1.0.5
 Declared license: MIT OR Apache-2.0
 Authors: Alex Crichton <alex@alexcrichton.com>
@@ -613,13 +578,6 @@ Authors: Zicklag <zicklag@katharostech.com>
 Source: https://github.com/katharostech/cfg_aliases
 Source archive: https://crates.io/api/v1/crates/cfg_aliases/0.2.2/download
 License text IDs: 31b94860253d8ec7
-
-cgl 0.3.2
-Declared license: MIT / Apache-2.0
-Authors: The Servo Project Developers
-Source: https://github.com/servo/cgl-rs
-Source archive: https://crates.io/api/v1/crates/cgl/0.3.2/download
-License text IDs: ec82b96487e9e778, a60eea8175145316, 62065228e42caebc
 
 chacha20 0.10.2
 Declared license: MIT OR Apache-2.0
@@ -642,13 +600,6 @@ Source: https://github.com/RustCrypto/traits
 Source archive: https://crates.io/api/v1/crates/cipher/0.4.4/download
 License text IDs: a9040321c3712d8f, 5c7bd92d1f096f12
 
-clang-sys 1.9.1
-Declared license: Apache-2.0
-Authors: Kyle Mayes <kyle@mayeses.com>
-Source: https://github.com/KyleMayes/clang-sys
-Source archive: https://crates.io/api/v1/crates/clang-sys/1.9.1/download
-License text IDs: cfc7749b96f63bd3
-
 cmake 0.1.58
 Declared license: MIT OR Apache-2.0
 Authors: Alex Crichton <alex@alexcrichton.com>
@@ -663,25 +614,11 @@ Source: https://github.com/servo/core-foundation-rs
 Source archive: https://crates.io/api/v1/crates/cocoa/0.25.0/download
 License text IDs: a60eea8175145316, 62065228e42caebc
 
-cocoa 0.26.1
-Declared license: MIT OR Apache-2.0
-Authors: The Servo Project Developers
-Source: https://github.com/servo/core-foundation-rs
-Source archive: https://crates.io/api/v1/crates/cocoa/0.26.1/download
-License text IDs: a60eea8175145316, 62065228e42caebc
-
 cocoa-foundation 0.1.2
 Declared license: MIT OR Apache-2.0
 Authors: The Servo Project Developers
 Source: https://github.com/servo/core-foundation-rs
 Source archive: https://crates.io/api/v1/crates/cocoa-foundation/0.1.2/download
-License text IDs: a60eea8175145316, 62065228e42caebc
-
-cocoa-foundation 0.2.1
-Declared license: MIT OR Apache-2.0
-Authors: The Servo Project Developers
-Source: https://github.com/servo/core-foundation-rs
-Source archive: https://crates.io/api/v1/crates/cocoa-foundation/0.2.1/download
 License text IDs: a60eea8175145316, 62065228e42caebc
 
 codespan-reporting 0.13.1
@@ -704,20 +641,6 @@ Authors: Markus Westerlind <marwes91@gmail.com>
 Source: https://github.com/Marwes/combine
 Source archive: https://crates.io/api/v1/crates/combine/4.6.8/download
 License text IDs: 9bbc1b3dc4674a9e
-
-compression-codecs 0.4.45
-Declared license: MIT OR Apache-2.0
-Authors: Wim Looman <wim@nemo157.com>, Allen Bui <fairingrey@gmail.com>
-Source: https://github.com/Nullus157/async-compression
-Source archive: https://crates.io/api/v1/crates/compression-codecs/0.4.45/download
-License text IDs: a60eea8175145316, 88d1e3160df48926
-
-compression-core 0.4.33
-Declared license: MIT OR Apache-2.0
-Authors: Wim Looman <wim@nemo157.com>, Allen Bui <fairingrey@gmail.com>
-Source: https://github.com/Nullus157/async-compression
-Source archive: https://crates.io/api/v1/crates/compression-core/0.4.33/download
-License text IDs: a60eea8175145316, 88d1e3160df48926
 
 concurrent-queue 2.5.0
 Declared license: Apache-2.0 OR MIT
@@ -817,26 +740,12 @@ Source: https://github.com/servo/core-foundation-rs
 Source archive: https://crates.io/api/v1/crates/core-graphics-types/0.2.0/download
 License text IDs: a60eea8175145316, 62065228e42caebc
 
-core-graphics2 0.5.2
-Declared license: MIT OR Apache-2.0
-Authors: Zhou Wei <zhouwei@ehom.net>
-Source: https://github.com/rust-media/apple-media-rs
-Source archive: https://crates.io/api/v1/crates/core-graphics2/0.5.2/download
-License text IDs: a60eea8175145316, 4646dda6399fccb0
-
 core-text 21.0.0
 Declared license: MIT OR Apache-2.0
 Authors: The Servo Project Developers
 Source: https://github.com/servo/core-foundation-rs
 Source archive: https://crates.io/api/v1/crates/core-text/21.0.0/download
 License text IDs: a60eea8175145316, 62065228e42caebc
-
-core-video 0.5.2
-Declared license: MIT OR Apache-2.0
-Authors: Zhou Wei <zhouwei@ehom.net>
-Source: https://github.com/rust-media/apple-media-rs
-Source archive: https://crates.io/api/v1/crates/core-video/0.5.2/download
-License text IDs: a60eea8175145316, 4646dda6399fccb0
 
 core_detect 1.0.0
 Declared license: MIT/Apache-2.0
@@ -892,13 +801,6 @@ Declared license: MIT OR Apache-2.0
 Authors:
 Source: https://github.com/crossbeam-rs/crossbeam
 Source archive: https://crates.io/api/v1/crates/crossbeam-epoch/0.9.21/download
-License text IDs: a60eea8175145316, 5734ed989dfca1f6
-
-crossbeam-queue 0.3.14
-Declared license: MIT OR Apache-2.0
-Authors:
-Source: https://github.com/crossbeam-rs/crossbeam
-Source archive: https://crates.io/api/v1/crates/crossbeam-queue/0.3.14/download
 License text IDs: a60eea8175145316, 5734ed989dfca1f6
 
 crossbeam-utils 0.8.23
@@ -1162,13 +1064,6 @@ Source: https://github.com/indexmap-rs/equivalent
 Source archive: https://crates.io/api/v1/crates/equivalent/1.0.2/download
 License text IDs: a60eea8175145316, 7365cc8878a1d7ce
 
-erased-serde 0.4.10
-Declared license: MIT OR Apache-2.0
-Authors: David Tolnay <dtolnay@gmail.com>
-Source: https://github.com/dtolnay/erased-serde
-Source archive: https://crates.io/api/v1/crates/erased-serde/0.4.10/download
-License text IDs: 62c7a1e35f564068, 23f18e03dc49df91
-
 errno 0.3.14
 Declared license: MIT OR Apache-2.0
 Authors: Chris Wong <lambda.fairy@gmail.com>, Dan Gohman <dev@sunfishcode.online>
@@ -1246,13 +1141,6 @@ Source: https://github.com/rust-lang/cc-rs
 Source archive: https://crates.io/api/v1/crates/find-msvc-tools/0.1.14/download
 License text IDs: a60eea8175145316, 378f5840b258e277
 
-fixedbitset 0.5.7
-Declared license: MIT OR Apache-2.0
-Authors: bluss
-Source: https://github.com/petgraph/fixedbitset
-Source archive: https://crates.io/api/v1/crates/fixedbitset/0.5.7/download
-License text IDs: a60eea8175145316, ce592787ff2321fe
-
 flate2 1.1.10
 Declared license: MIT OR Apache-2.0
 Authors: Alex Crichton <alex@alexcrichton.com>, Josh Triplett <josh@joshtriplett.org>
@@ -1274,13 +1162,6 @@ Source: https://github.com/notriddle/rust-float-ord
 Source archive: https://crates.io/api/v1/crates/float-ord/0.3.2/download
 License text IDs: c6596eb7be8581c1, 0a371b88c0f6a876
 
-float_next_after 1.0.0
-Declared license: MIT
-Authors: Bronson Brown-deVost <bronsonbdevost@gmail.com>
-Source: https://gitlab.com/bronsonbdevost/next_afterf
-Source archive: https://crates.io/api/v1/crates/float_next_after/1.0.0/download
-License text IDs: 0604d5817110dacc
-
 fluent-uri 0.1.4
 Declared license: MIT
 Authors: Scallop Ye <yescallop@gmail.com>
@@ -1301,13 +1182,6 @@ Authors: Alex Crichton <alex@alexcrichton.com>
 Source: https://github.com/servo/rust-fnv
 Source archive: https://crates.io/api/v1/crates/fnv/1.0.7/download
 License text IDs: a60eea8175145316, 65fdb6c76cd61612
-
-foldhash 0.1.5
-Declared license: Zlib
-Authors: Orson Peters <orsonpeters@gmail.com>
-Source: https://github.com/orlp/foldhash
-Source archive: https://crates.io/api/v1/crates/foldhash/0.1.5/download
-License text IDs: b1181a40b2a7b25c
 
 foldhash 0.2.0
 Declared license: Zlib
@@ -1413,13 +1287,6 @@ Authors:
 Source: https://github.com/rust-lang/futures-rs
 Source archive: https://crates.io/api/v1/crates/futures-channel/0.3.34/download
 License text IDs: 275c491d6d116055, 6652c868f35dfe5e
-
-futures-concurrency 7.7.1
-Declared license: MIT OR Apache-2.0
-Authors: Yoshua Wuyts <yoshuawuyts@gmail.com>
-Source: https://github.com/yoshuawuyts/futures-concurrency
-Source archive: https://crates.io/api/v1/crates/futures-concurrency/7.7.1/download
-License text IDs: e4705ddab847449a, 24e5860bf589d850
 
 futures-core 0.3.34
 Declared license: MIT OR Apache-2.0
@@ -1582,137 +1449,193 @@ Source: https://github.com/Traverse-Research/gpu-allocator
 Source archive: https://crates.io/api/v1/crates/gpu-allocator/0.28.0/download
 License text IDs: 0178e21322b0e88a, ad41be6cc6538b29
 
-gpu-descriptor 0.3.2
-Declared license: MIT OR Apache-2.0
-Authors: Zakarum <zakarumych@ya.ru>
-Source: https://github.com/zakarumych/gpu-descriptor
-Source archive: https://crates.io/api/v1/crates/gpu-descriptor/0.3.2/download
-License text IDs: f72143f7e9d9fb8b
-
-gpu-descriptor-types 0.2.0
-Declared license: MIT OR Apache-2.0
-Authors: Zakarum <zakarumych@ya.ru>
-Source: https://github.com/zakarumych/gpu-descriptor
-Source archive: https://crates.io/api/v1/crates/gpu-descriptor-types/0.2.0/download
-License text IDs: f72143f7e9d9fb8b
-
-gpui-base 0.7.1
+gpui-base 0.11.0
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/longbridge/gpui-kit
-Git source: git+https://github.com/longbridge/gpui-kit?rev=c1bda59e67f46266991a230ae94f749af496af2a#c1bda59e67f46266991a230ae94f749af496af2a
+Git source: git+https://github.com/longbridge/gpui-kit?rev=e97fe438129c5e4ccab504f2e6fafd9a4e396bba#e97fe438129c5e4ccab504f2e6fafd9a4e396bba
 License text IDs: d1b0449e5478c574
 
-gpui-component 0.7.1
+gpui-component 0.11.0
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/longbridge/gpui-kit
-Git source: git+https://github.com/longbridge/gpui-kit?rev=c1bda59e67f46266991a230ae94f749af496af2a#c1bda59e67f46266991a230ae94f749af496af2a
+Git source: git+https://github.com/longbridge/gpui-kit?rev=e97fe438129c5e4ccab504f2e6fafd9a4e396bba#e97fe438129c5e4ccab504f2e6fafd9a4e396bba
 License text IDs: d1b0449e5478c574
 
-gpui-component-macros 0.7.1
+gpui-component-macros 0.11.0
 Declared license: Apache-2.0
 Authors:
-Source: git+https://github.com/longbridge/gpui-kit?rev=c1bda59e67f46266991a230ae94f749af496af2a#c1bda59e67f46266991a230ae94f749af496af2a
-Git source: git+https://github.com/longbridge/gpui-kit?rev=c1bda59e67f46266991a230ae94f749af496af2a#c1bda59e67f46266991a230ae94f749af496af2a
+Source: git+https://github.com/longbridge/gpui-kit?rev=e97fe438129c5e4ccab504f2e6fafd9a4e396bba#e97fe438129c5e4ccab504f2e6fafd9a4e396bba
+Git source: git+https://github.com/longbridge/gpui-kit?rev=e97fe438129c5e4ccab504f2e6fafd9a4e396bba#e97fe438129c5e4ccab504f2e6fafd9a4e396bba
 License text IDs: d1b0449e5478c574
 
-gpui-kit 0.7.1
+gpui-fast 0.1.19
+Declared license: Apache-2.0
+Authors: Nathan Sobo <nathan@zed.dev>, Longbridge
+Source: https://github.com/longbridge/gpui-fast
+Source archive: https://crates.io/api/v1/crates/gpui-fast/0.1.19/download
+License text IDs: 5f78a733701db49b
+
+gpui-fast-apple 0.1.19
+Declared license: Apache-2.0
+Authors: Longbridge
+Source: https://github.com/longbridge/gpui-fast
+Source archive: https://crates.io/api/v1/crates/gpui-fast-apple/0.1.19/download
+License text IDs: 5f78a733701db49b
+
+gpui-fast-linux 0.1.19
+Declared license: Apache-2.0
+Authors: Longbridge
+Source: https://github.com/longbridge/gpui-fast
+Source archive: https://crates.io/api/v1/crates/gpui-fast-linux/0.1.19/download
+License text IDs: 5f78a733701db49b
+
+gpui-fast-macos 0.1.19
+Declared license: Apache-2.0
+Authors: Longbridge
+Source: https://github.com/longbridge/gpui-fast
+Source archive: https://crates.io/api/v1/crates/gpui-fast-macos/0.1.19/download
+License text IDs: 5f78a733701db49b
+
+gpui-fast-macros 0.1.19
+Declared license: Apache-2.0
+Authors: Longbridge
+Source: https://github.com/longbridge/gpui-fast
+Source archive: https://crates.io/api/v1/crates/gpui-fast-macros/0.1.19/download
+License text IDs: 5f78a733701db49b
+
+gpui-fast-platform 0.1.19
+Declared license: Apache-2.0
+Authors: Longbridge
+Source: https://github.com/longbridge/gpui-fast
+Source archive: https://crates.io/api/v1/crates/gpui-fast-platform/0.1.19/download
+License text IDs: 5f78a733701db49b
+
+gpui-fast-scheduler 0.1.19
+Declared license: Apache-2.0
+Authors: Longbridge
+Source: https://github.com/longbridge/gpui-fast
+Source archive: https://crates.io/api/v1/crates/gpui-fast-scheduler/0.1.19/download
+License text IDs: 5f78a733701db49b
+
+gpui-fast-web 0.1.19
+Declared license: Apache-2.0
+Authors: Longbridge
+Source: https://github.com/longbridge/gpui-fast
+Source archive: https://crates.io/api/v1/crates/gpui-fast-web/0.1.19/download
+License text IDs: 5f78a733701db49b
+
+gpui-fast-wgpu 0.1.19
+Declared license: Apache-2.0
+Authors: Longbridge
+Source: https://github.com/longbridge/gpui-fast
+Source archive: https://crates.io/api/v1/crates/gpui-fast-wgpu/0.1.19/download
+License text IDs: 5f78a733701db49b
+
+gpui-fast-windows 0.1.19
+Declared license: Apache-2.0
+Authors: Longbridge
+Source: https://github.com/longbridge/gpui-fast
+Source archive: https://crates.io/api/v1/crates/gpui-fast-windows/0.1.19/download
+License text IDs: 5f78a733701db49b
+
+gpui-kit 0.11.0
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/longbridge/gpui-kit
-Git source: git+https://github.com/longbridge/gpui-kit?rev=c1bda59e67f46266991a230ae94f749af496af2a#c1bda59e67f46266991a230ae94f749af496af2a
+Git source: git+https://github.com/longbridge/gpui-kit?rev=e97fe438129c5e4ccab504f2e6fafd9a4e396bba#e97fe438129c5e4ccab504f2e6fafd9a4e396bba
 License text IDs: d1b0449e5478c574, 8a9ccf144b2d5bf5
 
-gpui-kit-assets 0.7.1
+gpui-kit-assets 0.11.0
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/longbridge/gpui-kit
-Git source: git+https://github.com/longbridge/gpui-kit?rev=c1bda59e67f46266991a230ae94f749af496af2a#c1bda59e67f46266991a230ae94f749af496af2a
+Git source: git+https://github.com/longbridge/gpui-kit?rev=e97fe438129c5e4ccab504f2e6fafd9a4e396bba#e97fe438129c5e4ccab504f2e6fafd9a4e396bba
 License text IDs: b495047bd93a9b06
 
-gpui-pre 0.3.8
+gpui-pre 0.3.14
 Declared license: Apache-2.0
 Authors: Nathan Sobo <nathan@zed.dev>
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-apple 0.3.8
+gpui-pre-apple 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-apple/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-apple/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-collections 0.3.8
+gpui-pre-collections 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-collections/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-collections/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-derive-refineable 0.3.8
+gpui-pre-derive-refineable 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-derive-refineable/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-derive-refineable/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-http-client 0.3.8
+gpui-pre-http-client 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-http-client/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-http-client/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-http-client-tls 0.3.8
+gpui-pre-http-client-tls 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-http-client-tls/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-http-client-tls/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-linux 0.3.8
+gpui-pre-ios 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-linux/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-ios/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-macos 0.3.8
+gpui-pre-linux 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-macos/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-linux/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-macros 0.3.8
+gpui-pre-macos 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-macros/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-macos/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-perf 0.3.8
+gpui-pre-macros 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-perf/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-macros/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-platform 0.3.8
+gpui-pre-platform 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-platform/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-platform/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-refineable 0.3.8
+gpui-pre-refineable 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-refineable/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-refineable/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
 gpui-pre-reqwest 0.12.15
@@ -1722,88 +1645,74 @@ Source: https://github.com/seanmonstar/reqwest
 Source archive: https://crates.io/api/v1/crates/gpui-pre-reqwest/0.12.15/download
 License text IDs: 751963a8b88c0e3a, 47d4e1803702728e
 
-gpui-pre-reqwest-client 0.3.8
+gpui-pre-reqwest-client 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-reqwest-client/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-reqwest-client/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-scheduler 0.3.8
+gpui-pre-scheduler 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-scheduler/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-scheduler/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-shared-string 0.3.8
+gpui-pre-shared-string 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-shared-string/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-shared-string/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-sum-tree 0.3.8
+gpui-pre-sum-tree 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-sum-tree/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-sum-tree/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-util 0.3.8
+gpui-pre-util 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-util/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-util/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-util-macros 0.3.8
+gpui-pre-web 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-util-macros/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-web/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-web 0.3.8
+gpui-pre-wgpu 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-web/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-wgpu/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-wgpu 0.3.8
+gpui-pre-windows 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-wgpu/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-windows/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-windows 0.3.8
+gpui-pre-ztracing 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-windows/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-ztracing/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-pre-zlog 0.3.8
+gpui-pre-ztracing-macro 0.3.14
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-zlog/0.3.8/download
-License text IDs: 752daf2fb234ca4a
-
-gpui-pre-ztracing 0.3.8
-Declared license: Apache-2.0
-Authors:
-Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-ztracing/0.3.8/download
-License text IDs: 752daf2fb234ca4a
-
-gpui-pre-ztracing-macro 0.3.8
-Declared license: Apache-2.0
-Authors:
-Source: https://github.com/zed-industries/zed
-Source archive: https://crates.io/api/v1/crates/gpui-pre-ztracing-macro/0.3.8/download
+Source archive: https://crates.io/api/v1/crates/gpui-pre-ztracing-macro/0.3.14/download
 License text IDs: 752daf2fb234ca4a
 
 granit-parser 1.3.0
@@ -1846,13 +1755,6 @@ Declared license: MIT OR Apache-2.0
 Authors: Amanieu d'Antras <amanieu@gmail.com>
 Source: https://github.com/rust-lang/hashbrown
 Source archive: https://crates.io/api/v1/crates/hashbrown/0.14.5/download
-License text IDs: a60eea8175145316, ff8f68cb076caf8c
-
-hashbrown 0.15.5
-Declared license: MIT OR Apache-2.0
-Authors: Amanieu d'Antras <amanieu@gmail.com>
-Source: https://github.com/rust-lang/hashbrown
-Source archive: https://crates.io/api/v1/crates/hashbrown/0.15.5/download
 License text IDs: a60eea8175145316, ff8f68cb076caf8c
 
 hashbrown 0.16.1
@@ -1903,13 +1805,6 @@ Authors: KokaKiwi <kokakiwi@kokakiwi.net>
 Source: https://github.com/KokaKiwi/rust-hex
 Source archive: https://crates.io/api/v1/crates/hex/0.4.3/download
 License text IDs: c6596eb7be8581c1, f7bdb3426d045cd5
-
-hexf-parse 0.2.1
-Declared license: CC0-1.0
-Authors: Kang Seonghoon <public+rust@mearie.org>
-Source: https://github.com/lifthrasiir/hexf
-Source archive: https://crates.io/api/v1/crates/hexf-parse/0.2.1/download
-License text IDs: a2010f343487d3f7
 
 hkdf 0.12.4
 Declared license: MIT OR Apache-2.0
@@ -2002,53 +1897,81 @@ Source: https://github.com/strawlab/iana-time-zone
 Source archive: https://crates.io/api/v1/crates/iana-time-zone-haiku/0.1.2/download
 License text IDs: 696759d65dfe558f, da28ccc6b158fc2d
 
-icu_collections 2.3.0
+icu_collections 2.4.0
 Declared license: Unicode-3.0
 Authors: The ICU4X Project Developers
 Source: https://github.com/unicode-org/icu4x
-Source archive: https://crates.io/api/v1/crates/icu_collections/2.3.0/download
+Source archive: https://crates.io/api/v1/crates/icu_collections/2.4.0/download
 License text IDs: f367c1b8e1aa2624
 
-icu_locale_core 2.3.0
+icu_locale_core 2.4.0
 Declared license: Unicode-3.0
 Authors: The ICU4X Project Developers
 Source: https://github.com/unicode-org/icu4x
-Source archive: https://crates.io/api/v1/crates/icu_locale_core/2.3.0/download
+Source archive: https://crates.io/api/v1/crates/icu_locale_core/2.4.0/download
 License text IDs: f367c1b8e1aa2624
 
-icu_normalizer 2.3.0
+icu_locale_fallback 2.4.0
 Declared license: Unicode-3.0
 Authors: The ICU4X Project Developers
 Source: https://github.com/unicode-org/icu4x
-Source archive: https://crates.io/api/v1/crates/icu_normalizer/2.3.0/download
+Source archive: https://crates.io/api/v1/crates/icu_locale_fallback/2.4.0/download
 License text IDs: f367c1b8e1aa2624
 
-icu_normalizer_data 2.3.0
+icu_locale_fallback_data 2.4.0
 Declared license: Unicode-3.0
 Authors: The ICU4X Project Developers
 Source: https://github.com/unicode-org/icu4x
-Source archive: https://crates.io/api/v1/crates/icu_normalizer_data/2.3.0/download
+Source archive: https://crates.io/api/v1/crates/icu_locale_fallback_data/2.4.0/download
 License text IDs: f367c1b8e1aa2624
 
-icu_properties 2.3.0
+icu_normalizer 2.4.0
 Declared license: Unicode-3.0
 Authors: The ICU4X Project Developers
 Source: https://github.com/unicode-org/icu4x
-Source archive: https://crates.io/api/v1/crates/icu_properties/2.3.0/download
+Source archive: https://crates.io/api/v1/crates/icu_normalizer/2.4.0/download
 License text IDs: f367c1b8e1aa2624
 
-icu_properties_data 2.3.0
+icu_normalizer_data 2.4.0
 Declared license: Unicode-3.0
 Authors: The ICU4X Project Developers
 Source: https://github.com/unicode-org/icu4x
-Source archive: https://crates.io/api/v1/crates/icu_properties_data/2.3.0/download
+Source archive: https://crates.io/api/v1/crates/icu_normalizer_data/2.4.0/download
 License text IDs: f367c1b8e1aa2624
 
-icu_provider 2.3.1
+icu_properties 2.4.0
 Declared license: Unicode-3.0
 Authors: The ICU4X Project Developers
 Source: https://github.com/unicode-org/icu4x
-Source archive: https://crates.io/api/v1/crates/icu_provider/2.3.1/download
+Source archive: https://crates.io/api/v1/crates/icu_properties/2.4.0/download
+License text IDs: f367c1b8e1aa2624
+
+icu_properties_data 2.4.0
+Declared license: Unicode-3.0
+Authors: The ICU4X Project Developers
+Source: https://github.com/unicode-org/icu4x
+Source archive: https://crates.io/api/v1/crates/icu_properties_data/2.4.0/download
+License text IDs: f367c1b8e1aa2624
+
+icu_provider 2.4.0
+Declared license: Unicode-3.0
+Authors: The ICU4X Project Developers
+Source: https://github.com/unicode-org/icu4x
+Source archive: https://crates.io/api/v1/crates/icu_provider/2.4.0/download
+License text IDs: f367c1b8e1aa2624
+
+icu_segmenter 2.4.0
+Declared license: Unicode-3.0
+Authors: The ICU4X Project Developers
+Source: https://github.com/unicode-org/icu4x
+Source archive: https://crates.io/api/v1/crates/icu_segmenter/2.4.0/download
+License text IDs: f367c1b8e1aa2624
+
+icu_segmenter_data 2.4.0
+Declared license: Unicode-3.0
+Authors: The ICU4X Project Developers
+Source: https://github.com/unicode-org/icu4x
+Source archive: https://crates.io/api/v1/crates/icu_segmenter_data/2.4.0/download
 License text IDs: f367c1b8e1aa2624
 
 idna 1.1.0
@@ -2156,13 +2079,6 @@ Source: https://github.com/dtolnay/inventory
 Source archive: https://crates.io/api/v1/crates/inventory/0.3.24/download
 License text IDs: 62c7a1e35f564068, 23f18e03dc49df91
 
-io-surface 0.16.1
-Declared license: MIT OR Apache-2.0
-Authors: The Servo Project Developers
-Source: https://github.com/servo/core-foundation-rs
-Source archive: https://crates.io/api/v1/crates/io-surface/0.16.1/download
-License text IDs: a60eea8175145316, 62065228e42caebc
-
 ipnet 2.12.2
 Declared license: MIT OR Apache-2.0
 Authors: Kris Price <kris@krisprice.nz>
@@ -2211,6 +2127,41 @@ Authors: David Tolnay <dtolnay@gmail.com>
 Source: https://github.com/dtolnay/itoa
 Source archive: https://crates.io/api/v1/crates/itoa/1.0.18/download
 License text IDs: 62c7a1e35f564068, 23f18e03dc49df91
+
+jiff 1.0.3
+Declared license: Unlicense OR MIT
+Authors: Andrew Gallant <jamslam@gmail.com>
+Source: https://github.com/BurntSushi/jiff
+Source archive: https://crates.io/api/v1/crates/jiff/1.0.3/download
+License text IDs: 01c266bced4a434d, 0f96a83840e146e4, 7e12e5df4bae12cb
+
+jiff-core 1.0.2
+Declared license: Unlicense OR MIT
+Authors: Andrew Gallant <jamslam@gmail.com>
+Source: https://github.com/BurntSushi/jiff
+Source archive: https://crates.io/api/v1/crates/jiff-core/1.0.2/download
+License text IDs: 01c266bced4a434d, 0f96a83840e146e4, 7e12e5df4bae12cb
+
+jiff-static 1.0.3
+Declared license: Unlicense OR MIT
+Authors: Andrew Gallant <jamslam@gmail.com>
+Source: https://github.com/BurntSushi/jiff
+Source archive: https://crates.io/api/v1/crates/jiff-static/1.0.3/download
+License text IDs: 01c266bced4a434d, 0f96a83840e146e4, 7e12e5df4bae12cb
+
+jiff-tzdb 1.0.0
+Declared license: Unlicense OR MIT
+Authors: Andrew Gallant <jamslam@gmail.com>
+Source: https://github.com/BurntSushi/jiff
+Source archive: https://crates.io/api/v1/crates/jiff-tzdb/1.0.0/download
+License text IDs: 01c266bced4a434d, 0f96a83840e146e4, 7e12e5df4bae12cb
+
+jiff-tzdb-platform 1.0.0
+Declared license: Unlicense OR MIT
+Authors: Andrew Gallant <jamslam@gmail.com>
+Source: https://github.com/BurntSushi/jiff
+Source archive: https://crates.io/api/v1/crates/jiff-tzdb-platform/1.0.0/download
+License text IDs: 01c266bced4a434d, 0f96a83840e146e4, 7e12e5df4bae12cb
 
 jni 0.22.4
 Declared license: MIT OR Apache-2.0
@@ -2310,33 +2261,12 @@ Source: https://github.com/rust-lang-nursery/lazy-static.rs
 Source archive: https://crates.io/api/v1/crates/lazy_static/1.5.1/download
 License text IDs: a60eea8175145316, 23f18e03dc49df91
 
-leak 0.1.2
-Declared license: Apache-2.0 OR MIT
-Authors: Cody P Schafer <dev@codyps.com>
-Source: https://github.com/jmesmon/leak.git
-Source archive: https://crates.io/api/v1/crates/leak/0.1.2/download
-License text IDs: 074e6e32c86a4c0e
-
-leaky-cow 0.1.1
-Declared license: MIT / Apache-2.0
-Authors: Michael Howell <michael@notriddle.com>
-Source: https://github.com/notriddle/rust-leaky-cow
-Source archive: https://crates.io/api/v1/crates/leaky-cow/0.1.1/download
-License text IDs: 074e6e32c86a4c0e
-
 lebe 0.5.3
 Declared license: BSD-3-Clause
 Authors: johannesvollmer <contact@johannesvollmer.com>
 Source: https://github.com/johannesvollmer/lebe
 Source archive: https://crates.io/api/v1/crates/lebe/0.5.3/download
 License text IDs: e5d7cead4e816915
-
-libbz2-rs-sys 0.2.5
-Declared license: bzip2-1.0.6
-Authors:
-Source: https://github.com/trifectatechfoundation/libbzip2-rs
-Source archive: https://crates.io/api/v1/crates/libbz2-rs-sys/0.2.5/download
-License text IDs: 54e1fd7bd53273e6
 
 libc 0.2.189
 Declared license: MIT OR Apache-2.0
@@ -2450,20 +2380,6 @@ Source: https://github.com/gluon-lang/lsp-types
 Source archive: https://crates.io/api/v1/crates/lsp-types/0.97.0/download
 License text IDs: a11232911aa0d746
 
-lyon 1.0.19
-Declared license: MIT OR Apache-2.0
-Authors: Nicolas Silva <nical@fastmail.com>
-Source: https://github.com/nical/lyon
-Source archive: https://crates.io/api/v1/crates/lyon/1.0.19/download
-License text IDs: 80f275e90d799911, 216486f29671a426
-
-lyon_algorithms 1.0.21
-Declared license: MIT OR Apache-2.0
-Authors: Nicolas Silva <nical@fastmail.com>
-Source: https://github.com/nical/lyon
-Source archive: https://crates.io/api/v1/crates/lyon_algorithms/1.0.21/download
-License text IDs: 80f275e90d799911, 216486f29671a426
-
 lyon_geom 1.0.19
 Declared license: MIT OR Apache-2.0
 Authors: Nicolas Silva <nical@fastmail.com>
@@ -2476,13 +2392,6 @@ Declared license: MIT OR Apache-2.0
 Authors: Nicolas Silva <nical@fastmail.com>
 Source: https://github.com/nical/lyon
 Source archive: https://crates.io/api/v1/crates/lyon_path/1.0.19/download
-License text IDs: 80f275e90d799911, 216486f29671a426
-
-lyon_tessellation 1.0.22
-Declared license: MIT OR Apache-2.0
-Authors: Nicolas Silva <nical@fastmail.com>
-Source: https://github.com/nical/lyon
-Source archive: https://crates.io/api/v1/crates/lyon_tessellation/1.0.22/download
 License text IDs: 80f275e90d799911, 216486f29671a426
 
 mac 0.1.1
@@ -2499,11 +2408,11 @@ Source: https://github.com/h4llow3En/mac-notification-sys
 Source archive: https://crates.io/api/v1/crates/mac-notification-sys/0.6.15/download
 License text IDs: 1299b4d9d15e9d67
 
-mach2 0.5.0
+mach2 0.6.0
 Declared license: BSD-2-Clause OR MIT OR Apache-2.0
 Authors:
 Source: https://github.com/JohnTitor/mach2
-Source archive: https://crates.io/api/v1/crates/mach2/0.5.0/download
+Source archive: https://crates.io/api/v1/crates/mach2/0.6.0/download
 License text IDs: 62c7a1e35f564068, 044983df14c97f2f, 3f9f0f7e5a5911a8
 
 malloc_buf 0.0.6
@@ -2569,13 +2478,6 @@ Source: https://github.com/Gilnaa/memoffset
 Source archive: https://crates.io/api/v1/crates/memoffset/0.9.1/download
 License text IDs: 3234ac55816264ee
 
-metal 0.33.0
-Declared license: MIT OR Apache-2.0
-Authors: gfx-rs developers
-Source: https://github.com/gfx-rs/metal-rs
-Source archive: https://crates.io/api/v1/crates/metal/0.33.0/download
-License text IDs: a60eea8175145316, 0621878e61f0d0fd
-
 mime 0.3.17
 Declared license: MIT OR Apache-2.0
 Authors: Sean McArthur <sean@seanmonstar.com>
@@ -2589,13 +2491,6 @@ Authors: Austin Bonander <austin.bonander@gmail.com>
 Source: https://github.com/abonander/mime_guess
 Source archive: https://crates.io/api/v1/crates/mime_guess/2.0.5/download
 License text IDs: 6919f1acec82afc7
-
-minimal-lexical 0.2.1
-Declared license: MIT/Apache-2.0
-Authors: Alex Huszagh <ahuszagh@gmail.com>
-Source: https://github.com/Alexhuszagh/minimal-lexical
-Source archive: https://crates.io/api/v1/crates/minimal-lexical/0.2.1/download
-License text IDs: 8173d5c29b4f956d, 23f18e03dc49df91, dbe1fff0fb1314b6
 
 miniz_oxide 0.8.9
 Declared license: MIT OR Zlib OR Apache-2.0
@@ -2632,11 +2527,18 @@ Source: https://github.com/hsivonen/multiversion_no_op
 Source archive: https://crates.io/api/v1/crates/multiversion_no_op/1.0.0/download
 License text IDs: cfc7749b96f63bd3, 3fa4ca83dcc92378
 
-naga 29.0.4
+naga 30.0.2
 Declared license: MIT OR Apache-2.0
 Authors: gfx-rs developers
 Source: https://github.com/gfx-rs/wgpu
-Source archive: https://crates.io/api/v1/crates/naga/29.0.4/download
+Source archive: https://crates.io/api/v1/crates/naga/30.0.2/download
+License text IDs: a6cba85bc92e0cff, dc0d97139e820581
+
+naga-types 30.0.2
+Declared license: MIT OR Apache-2.0
+Authors: gfx-rs developers
+Source: https://github.com/gfx-rs/wgpu
+Source archive: https://crates.io/api/v1/crates/naga-types/30.0.2/download
 License text IDs: a6cba85bc92e0cff, dc0d97139e820581
 
 ndk-sys 0.6.0+11769913
@@ -2666,13 +2568,6 @@ Authors: Parity Technologies <admin@parity.io>
 Source: https://github.com/paritytech/nohash-hasher
 Source archive: https://crates.io/api/v1/crates/nohash-hasher/0.2.0/download
 License text IDs: cfc7749b96f63bd3, ec353d4fecf7963b
-
-nom 7.1.3
-Declared license: MIT
-Authors: contact@geoffroycouprie.com
-Source: https://github.com/Geal/nom
-Source archive: https://crates.io/api/v1/crates/nom/7.1.3/download
-License text IDs: 4dbda04344456f09
 
 nom 8.0.0
 Declared license: MIT
@@ -2722,13 +2617,6 @@ Authors: MSxDOS <melcodos@gmail.com>
 Source: https://github.com/MSxDOS/ntapi
 Source archive: https://crates.io/api/v1/crates/ntapi/0.4.3/download
 License text IDs: cf90d659de5c1e64, 11a7964ccc0dd115
-
-nu-ansi-term 0.50.3
-Declared license: MIT
-Authors: ogham@bsago.me, Ryan Scheel (Havvy) <ryan.havvy@gmail.com>, Josh Triplett <josh@joshtriplett.org>, The Nushell Project Developers
-Source: https://github.com/nushell/nu-ansi-term
-Source archive: https://crates.io/api/v1/crates/nu-ansi-term/0.50.3/download
-License text IDs: cfdb7491dfa8800a
 
 num 0.4.3
 Declared license: MIT OR Apache-2.0
@@ -2863,20 +2751,6 @@ Source: https://github.com/madsmtm/objc2
 Source archive: https://crates.io/api/v1/crates/objc2-cloud-kit/0.3.2/download
 License text IDs: 7f976f7e9cb2d87d
 
-objc2-core-audio 0.3.2
-Declared license: Zlib OR Apache-2.0 OR MIT
-Authors:
-Source: https://github.com/madsmtm/objc2
-Source archive: https://crates.io/api/v1/crates/objc2-core-audio/0.3.2/download
-License text IDs: 7f976f7e9cb2d87d
-
-objc2-core-audio-types 0.3.2
-Declared license: Zlib OR Apache-2.0 OR MIT
-Authors:
-Source: https://github.com/madsmtm/objc2
-Source archive: https://crates.io/api/v1/crates/objc2-core-audio-types/0.3.2/download
-License text IDs: 7f976f7e9cb2d87d
-
 objc2-core-data 0.2.2
 Declared license: MIT
 Authors:
@@ -2917,20 +2791,6 @@ Declared license: Zlib OR Apache-2.0 OR MIT
 Authors:
 Source: https://github.com/madsmtm/objc2
 Source archive: https://crates.io/api/v1/crates/objc2-core-image/0.3.2/download
-License text IDs: 7f976f7e9cb2d87d
-
-objc2-core-location 0.3.2
-Declared license: Zlib OR Apache-2.0 OR MIT
-Authors:
-Source: https://github.com/madsmtm/objc2
-Source archive: https://crates.io/api/v1/crates/objc2-core-location/0.3.2/download
-License text IDs: 7f976f7e9cb2d87d
-
-objc2-core-media 0.3.2
-Declared license: Zlib OR Apache-2.0 OR MIT
-Authors:
-Source: https://github.com/madsmtm/objc2
-Source archive: https://crates.io/api/v1/crates/objc2-core-media/0.3.2/download
 License text IDs: 7f976f7e9cb2d87d
 
 objc2-core-text 0.3.2
@@ -3003,11 +2863,25 @@ Source: https://github.com/madsmtm/objc2
 Source archive: https://crates.io/api/v1/crates/objc2-quartz-core/0.3.2/download
 License text IDs: 7f976f7e9cb2d87d
 
-objc2-screen-capture-kit 0.3.2
+objc2-security 0.3.2
 Declared license: Zlib OR Apache-2.0 OR MIT
 Authors:
 Source: https://github.com/madsmtm/objc2
-Source archive: https://crates.io/api/v1/crates/objc2-screen-capture-kit/0.3.2/download
+Source archive: https://crates.io/api/v1/crates/objc2-security/0.3.2/download
+License text IDs: 7f976f7e9cb2d87d
+
+objc2-ui-kit 0.3.2
+Declared license: Zlib OR Apache-2.0 OR MIT
+Authors:
+Source: https://github.com/madsmtm/objc2
+Source archive: https://crates.io/api/v1/crates/objc2-ui-kit/0.3.2/download
+License text IDs: 7f976f7e9cb2d87d
+
+objc2-uniform-type-identifiers 0.3.2
+Declared license: Zlib OR Apache-2.0 OR MIT
+Authors:
+Source: https://github.com/madsmtm/objc2
+Source archive: https://crates.io/api/v1/crates/objc2-uniform-type-identifiers/0.3.2/download
 License text IDs: 7f976f7e9cb2d87d
 
 objc2-user-notifications 0.3.2
@@ -3128,8 +3002,8 @@ Authors: Patrick Walton <pcwalton@mimiga.net>
 Source: https://github.com/servo/pathfinder
 Source archive: https://crates.io/api/v1/crates/pathfinder_geometry/0.5.1/download
 License text IDs: 074e6e32c86a4c0e
-// Copyright © 2020 The Pathfinder Project Developers.
 // Copyright © 2019 The Pathfinder Project Developers.
+// Copyright © 2020 The Pathfinder Project Developers.
 
 pathfinder_simd 0.5.6
 Declared license: MIT OR Apache-2.0
@@ -3271,13 +3145,6 @@ Source: https://github.com/smol-rs/polling
 Source archive: https://crates.io/api/v1/crates/polling/3.11.0/download
 License text IDs: a60eea8175145316, 23f18e03dc49df91
 
-pollster 0.2.5
-Declared license: Apache-2.0/MIT
-Authors: Joshua Barretto <joshua.s.barretto@gmail.com>
-Source: https://github.com/zesterer/pollster
-Source archive: https://crates.io/api/v1/crates/pollster/0.2.5/download
-License text IDs: a60eea8175145316, cc02a53316678ca2
-
 pollster 0.4.0
 Declared license: Apache-2.0/MIT
 Authors: Joshua Barretto <joshua.s.barretto@gmail.com>
@@ -3305,13 +3172,6 @@ Authors:
 Source: https://github.com/taiki-e/portable-atomic-util
 Source archive: https://crates.io/api/v1/crates/portable-atomic-util/0.2.8/download
 License text IDs: 0d542e0c8804e39a, 23f18e03dc49df91
-
-postage 0.5.0
-Declared license: MIT
-Authors: Austin Jones <implAustin@gmail.com>
-Source: https://github.com/austinjones/postage-rs
-Source archive: https://crates.io/api/v1/crates/postage/0.5.0/download
-License text IDs: d4a0afb0c4ac483f
 
 potential_utf 0.1.6
 Declared license: Unicode-3.0
@@ -3347,13 +3207,6 @@ Authors: Embark <opensource@embark-studios.com>, Gray Olson <gray@grayolson.com
 Source: https://github.com/EmbarkStudios/presser
 Source archive: https://crates.io/api/v1/crates/presser/0.3.1/download
 License text IDs: 8173d5c29b4f956d, 090a294a492ab2f4
-
-prettyplease 0.2.37
-Declared license: MIT OR Apache-2.0
-Authors: David Tolnay <dtolnay@gmail.com>
-Source: https://github.com/dtolnay/prettyplease
-Source archive: https://crates.io/api/v1/crates/prettyplease/0.2.37/download
-License text IDs: 62c7a1e35f564068, 23f18e03dc49df91
 
 proc-macro-crate 3.5.0
 Declared license: MIT OR Apache-2.0
@@ -4041,13 +3894,6 @@ Source: https://github.com/serde-rs/serde
 Source archive: https://crates.io/api/v1/crates/serde_derive_internals/0.30.0/download
 License text IDs: 62c7a1e35f564068, 23f18e03dc49df91
 
-serde_fmt 1.1.0
-Declared license: Apache-2.0 OR MIT
-Authors: Ashley Mannix <ashleymannix@live.com.au>
-Source: https://github.com/KodrAus/serde_fmt.git
-Source archive: https://crates.io/api/v1/crates/serde_fmt/1.1.0/download
-License text IDs: a60eea8175145316, 782a2a0d52424b8c
-
 serde_json 1.0.149
 Declared license: MIT OR Apache-2.0
 Authors: Erick Tryzelaar <erick.tryzelaar@gmail.com>, David Tolnay <dtolnay@gmail.com>
@@ -4104,26 +3950,12 @@ Source: https://github.com/RustCrypto/hashes
 Source archive: https://crates.io/api/v1/crates/sha2/0.11.0/download
 License text IDs: a9040321c3712d8f, 831e0f43ad0bf014
 
-sharded-slab 0.1.7
-Declared license: MIT
-Authors: Eliza Weisman <eliza@buoyant.io>
-Source: https://github.com/hawkw/sharded-slab
-Source archive: https://crates.io/api/v1/crates/sharded-slab/0.1.7/download
-License text IDs: eafbfa606bc005ed
-
 shellexpand 3.1.2
 Declared license: MIT/Apache-2.0
 Authors: Vladimir Matveev <vmatveev@citrine.cc>, Ian Jackson <iwj@torproject.org>
 Source: https://gitlab.com/ijackson/rust-shellexpand
 Source archive: https://crates.io/api/v1/crates/shellexpand/3.1.2/download
 License text IDs: a60eea8175145316, c3fbe6b3ba4ffe05
-
-shlex 1.3.0
-Declared license: MIT OR Apache-2.0
-Authors: comex <comexk@gmail.com>, Fenhl <fenhl@fenhl.net>, Adrian Taylor <adetaylor@chromium.org>, Alex Touchet <alextouchet@outlook.com>, Daniel Parks <dp+git@oxidized.org>, Garrett Berg <googberg@gmail.com>
-Source: https://github.com/comex/rust-shlex
-Source archive: https://crates.io/api/v1/crates/shlex/1.3.0/download
-License text IDs: 553fffcd9b1cb158, 4455bf75a9115410
 
 shlex 2.0.1
 Declared license: MIT OR Apache-2.0
@@ -4328,62 +4160,6 @@ Source: https://github.com/dalek-cryptography/subtle
 Source archive: https://crates.io/api/v1/crates/subtle/2.6.1/download
 License text IDs: d1fc1bc0d155df60
 
-sval 2.22.0
-Declared license: Apache-2.0 OR MIT
-Authors: Ashley Mannix <hey@kodraus.com>
-Source: https://github.com/sval-rs/sval
-Source archive: https://crates.io/api/v1/crates/sval/2.22.0/download
-License text IDs: a60eea8175145316, 5d1bf69a3993489f
-
-sval_buffer 2.22.0
-Declared license: Apache-2.0 OR MIT
-Authors: Ashley Mannix <hey@kodraus.com>
-Source: https://github.com/sval-rs/sval
-Source archive: https://crates.io/api/v1/crates/sval_buffer/2.22.0/download
-License text IDs: a60eea8175145316, 5d1bf69a3993489f
-
-sval_dynamic 2.22.0
-Declared license: Apache-2.0 OR MIT
-Authors: Ashley Mannix <hey@kodraus.com>
-Source: https://github.com/sval-rs/sval
-Source archive: https://crates.io/api/v1/crates/sval_dynamic/2.22.0/download
-License text IDs: a60eea8175145316, 5d1bf69a3993489f
-
-sval_fmt 2.22.0
-Declared license: Apache-2.0 OR MIT
-Authors: Ashley Mannix <hey@kodraus.com>
-Source: https://github.com/sval-rs/sval
-Source archive: https://crates.io/api/v1/crates/sval_fmt/2.22.0/download
-License text IDs: a60eea8175145316, 5d1bf69a3993489f
-
-sval_json 2.22.0
-Declared license: Apache-2.0 OR MIT
-Authors: Ashley Mannix <hey@kodraus.com>
-Source: https://github.com/sval-rs/sval
-Source archive: https://crates.io/api/v1/crates/sval_json/2.22.0/download
-License text IDs: a60eea8175145316, 5d1bf69a3993489f
-
-sval_nested 2.22.0
-Declared license: Apache-2.0 OR MIT
-Authors: Ashley Mannix <hey@kodraus.com>
-Source: https://github.com/sval-rs/sval
-Source archive: https://crates.io/api/v1/crates/sval_nested/2.22.0/download
-License text IDs: 154397a08d0cb342, 72af89a828df52a9
-
-sval_ref 2.22.0
-Declared license: Apache-2.0 OR MIT
-Authors: Ashley Mannix <hey@kodraus.com>
-Source: https://github.com/sval-rs/sval
-Source archive: https://crates.io/api/v1/crates/sval_ref/2.22.0/download
-License text IDs: a60eea8175145316, 5d1bf69a3993489f
-
-sval_serde 2.22.0
-Declared license: Apache-2.0 OR MIT
-Authors: Ashley Mannix <hey@kodraus.com>
-Source: https://github.com/sval-rs/sval
-Source archive: https://crates.io/api/v1/crates/sval_serde/2.22.0/download
-License text IDs: a60eea8175145316, 5d1bf69a3993489f
-
 svg_fmt 0.4.5
 Declared license: MIT/Apache-2.0
 Authors: Nicolas Silva <nical@fastmail.com>
@@ -4468,11 +4244,11 @@ Source: https://github.com/mullvad/system-configuration-rs
 Source archive: https://crates.io/api/v1/crates/system-configuration-sys/0.6.0/download
 License text IDs: a60eea8175145316, 000cbb5bea6f2182
 
-taffy 0.13.0
+taffy 0.15.1
 Declared license: MIT
 Authors: Alice Cecile <alice.i.cecile@gmail.com>, Johnathan Kelley <jkelleyrtp@gmail.com>, Nico Burns <nico@nicoburns.com>
 Source: https://github.com/DioxusLabs/taffy
-Source archive: https://crates.io/api/v1/crates/taffy/0.13.0/download
+Source archive: https://crates.io/api/v1/crates/taffy/0.15.1/download
 License text IDs: f97daf1a0124413d
 
 tao-core-video-sys 0.2.0
@@ -4545,13 +4321,6 @@ Source: https://github.com/dtolnay/thiserror
 Source archive: https://crates.io/api/v1/crates/thiserror-impl/2.0.21/download
 License text IDs: 62c7a1e35f564068, 23f18e03dc49df91
 
-thread_local 1.1.10
-Declared license: MIT OR Apache-2.0
-Authors: Amanieu d'Antras <amanieu@gmail.com>
-Source: https://github.com/Amanieu/thread_local-rs
-Source archive: https://crates.io/api/v1/crates/thread_local/1.1.10/download
-License text IDs: a60eea8175145316, c9a75f18b9ab2927
-
 tiff 0.11.3
 Declared license: MIT
 Authors: The image-rs Developers
@@ -4594,11 +4363,11 @@ Source: https://github.com/RazrFalcon/tiny-skia/tree/master/path
 Source archive: https://crates.io/api/v1/crates/tiny-skia-path/0.11.4/download
 License text IDs: 6d41e05f1d54fe72
 
-tinystr 0.8.4
+tinystr 0.8.5
 Declared license: Unicode-3.0
 Authors: The ICU4X Project Developers
 Source: https://github.com/unicode-org/icu4x
-Source archive: https://crates.io/api/v1/crates/tinystr/0.8.4/download
+Source archive: https://crates.io/api/v1/crates/tinystr/0.8.5/download
 License text IDs: f367c1b8e1aa2624
 
 tinyvec 1.13.3
@@ -4741,20 +4510,6 @@ Source: https://github.com/tokio-rs/tracing
 Source archive: https://crates.io/api/v1/crates/tracing-core/0.1.36/download
 License text IDs: 898b1ae9821e98da
 
-tracing-log 0.2.0
-Declared license: MIT
-Authors: Tokio Contributors <team@tokio.rs>
-Source: https://github.com/tokio-rs/tracing
-Source archive: https://crates.io/api/v1/crates/tracing-log/0.2.0/download
-License text IDs: 898b1ae9821e98da
-
-tracing-subscriber 0.3.23
-Declared license: MIT
-Authors: Eliza Weisman <eliza@buoyant.io>, David Barsky <me@davidbarsky.com>, Tokio Contributors <team@tokio.rs>
-Source: https://github.com/tokio-rs/tracing
-Source archive: https://crates.io/api/v1/crates/tracing-subscriber/0.3.23/download
-License text IDs: 898b1ae9821e98da
-
 triomphe 0.1.16
 Declared license: MIT OR Apache-2.0
 Authors: Manish Goregaokar <manishsmail@gmail.com>, The Servo Project Developers
@@ -4775,13 +4530,6 @@ Authors: Caleb Maclennan <caleb@alerque.com>, Laurenz Stampfl <laurenz.stampfl@g
 Source: https://github.com/harfbuzz/ttf-parser
 Source archive: https://crates.io/api/v1/crates/ttf-parser/0.25.1/download
 License text IDs: a60eea8175145316, f3c9fe731c701ed7
-
-typeid 1.0.3
-Declared license: MIT OR Apache-2.0
-Authors: David Tolnay <dtolnay@gmail.com>
-Source: https://github.com/dtolnay/typeid
-Source archive: https://crates.io/api/v1/crates/typeid/1.0.3/download
-License text IDs: 62c7a1e35f564068, 23f18e03dc49df91
 
 typenum 1.20.1
 Declared license: MIT OR Apache-2.0
@@ -4881,13 +4629,6 @@ Source: https://github.com/unicode-rs/unicode-width
 Source archive: https://crates.io/api/v1/crates/unicode-width/0.2.2/download
 License text IDs: a60eea8175145316, 7b63ecd5f1902af1
 
-unicode-xid 0.2.6
-Declared license: MIT OR Apache-2.0
-Authors: erick.tryzelaar <erick.tryzelaar@gmail.com>, kwantam <kwantam@gmail.com>, Manish Goregaokar <manishsmail@gmail.com>
-Source: https://github.com/unicode-rs/unicode-xid
-Source archive: https://crates.io/api/v1/crates/unicode-xid/0.2.6/download
-License text IDs: a60eea8175145316, 7b63ecd5f1902af1
-
 untrusted 0.9.0
 Declared license: ISC
 Authors: Brian Smith <brian@briansmith.org>
@@ -4943,34 +4684,6 @@ Authors: Luca Barbato <lu_zero@gentoo.org>
 Source: https://github.com/rust-av/v_frame
 Source archive: https://crates.io/api/v1/crates/v_frame/0.3.9/download
 License text IDs: 02b80951ce6c1dd2
-
-valuable 0.1.1
-Declared license: MIT
-Authors:
-Source: https://github.com/tokio-rs/valuable
-Source archive: https://crates.io/api/v1/crates/valuable/0.1.1/download
-License text IDs: ed60d479b8fd1f64
-
-value-bag 1.14.1
-Declared license: Apache-2.0 OR MIT
-Authors: Ashley Mannix <ashleymannix@live.com.au>
-Source: https://github.com/sval-rs/value-bag
-Source archive: https://crates.io/api/v1/crates/value-bag/1.14.1/download
-License text IDs: a60eea8175145316, 5d1bf69a3993489f
-
-value-bag-serde1 1.14.1
-Declared license: Apache-2.0 OR MIT
-Authors: Ashley Mannix <ashleymannix@live.com.au>
-Source: registry+https://github.com/rust-lang/crates.io-index
-Source archive: https://crates.io/api/v1/crates/value-bag-serde1/1.14.1/download
-License text IDs: a60eea8175145316, 5d1bf69a3993489f
-
-value-bag-sval2 1.14.1
-Declared license: Apache-2.0 OR MIT
-Authors: Ashley Mannix <ashleymannix@live.com.au>
-Source: registry+https://github.com/rust-lang/crates.io-index
-Source archive: https://crates.io/api/v1/crates/value-bag-sval2/1.14.1/download
-License text IDs: a60eea8175145316, 5d1bf69a3993489f
 
 version_check 0.9.5
 Declared license: MIT/Apache-2.0
@@ -5154,11 +4867,11 @@ Source: https://github.com/rustls/webpki-roots
 Source archive: https://crates.io/api/v1/crates/webpki-root-certs/1.0.9/download
 License text IDs: e271993808fec50a
 
-webpki-roots 1.0.9
+webpki-roots 1.0.12
 Declared license: CDLA-Permissive-2.0
 Authors:
 Source: https://github.com/rustls/webpki-roots
-Source archive: https://crates.io/api/v1/crates/webpki-roots/1.0.9/download
+Source archive: https://crates.io/api/v1/crates/webpki-roots/1.0.12/download
 License text IDs: e271993808fec50a
 
 weezl 0.1.12
@@ -5168,67 +4881,67 @@ Source: https://github.com/image-rs/weezl
 Source archive: https://crates.io/api/v1/crates/weezl/0.1.12/download
 License text IDs: 769f80b5bcb42ed0, 573f5227db835cd3
 
-wgpu 29.0.4
+wgpu 30.0.1
 Declared license: MIT OR Apache-2.0
 Authors: gfx-rs developers
 Source: https://github.com/gfx-rs/wgpu
-Source archive: https://crates.io/api/v1/crates/wgpu/29.0.4/download
+Source archive: https://crates.io/api/v1/crates/wgpu/30.0.1/download
 License text IDs: a6cba85bc92e0cff, dc0d97139e820581
 
-wgpu-core 29.0.4
+wgpu-core 30.0.2
 Declared license: MIT OR Apache-2.0
 Authors: gfx-rs developers
 Source: https://github.com/gfx-rs/wgpu
-Source archive: https://crates.io/api/v1/crates/wgpu-core/29.0.4/download
+Source archive: https://crates.io/api/v1/crates/wgpu-core/30.0.2/download
 License text IDs: a6cba85bc92e0cff, dc0d97139e820581
 
-wgpu-core-deps-apple 29.0.4
+wgpu-core-deps-apple 30.0.2
 Declared license: MIT OR Apache-2.0
 Authors: gfx-rs developers
 Source: https://github.com/gfx-rs/wgpu
-Source archive: https://crates.io/api/v1/crates/wgpu-core-deps-apple/29.0.4/download
+Source archive: https://crates.io/api/v1/crates/wgpu-core-deps-apple/30.0.2/download
 License text IDs: a6cba85bc92e0cff, dc0d97139e820581
 
-wgpu-core-deps-emscripten 29.0.4
+wgpu-core-deps-emscripten 30.0.2
 Declared license: MIT OR Apache-2.0
 Authors: gfx-rs developers
 Source: https://github.com/gfx-rs/wgpu
-Source archive: https://crates.io/api/v1/crates/wgpu-core-deps-emscripten/29.0.4/download
+Source archive: https://crates.io/api/v1/crates/wgpu-core-deps-emscripten/30.0.2/download
 License text IDs: a6cba85bc92e0cff, dc0d97139e820581
 
-wgpu-core-deps-wasm 29.0.4
+wgpu-core-deps-wasm 30.0.2
 Declared license: MIT OR Apache-2.0
 Authors: gfx-rs developers
 Source: https://github.com/gfx-rs/wgpu
-Source archive: https://crates.io/api/v1/crates/wgpu-core-deps-wasm/29.0.4/download
+Source archive: https://crates.io/api/v1/crates/wgpu-core-deps-wasm/30.0.2/download
 License text IDs: a6cba85bc92e0cff, dc0d97139e820581
 
-wgpu-core-deps-windows-linux-android 29.0.4
+wgpu-core-deps-windows-linux-android 30.0.2
 Declared license: MIT OR Apache-2.0
 Authors: gfx-rs developers
 Source: https://github.com/gfx-rs/wgpu
-Source archive: https://crates.io/api/v1/crates/wgpu-core-deps-windows-linux-android/29.0.4/download
+Source archive: https://crates.io/api/v1/crates/wgpu-core-deps-windows-linux-android/30.0.2/download
 License text IDs: a6cba85bc92e0cff, dc0d97139e820581
 
-wgpu-hal 29.0.4
+wgpu-hal 30.0.2
 Declared license: MIT OR Apache-2.0
 Authors: gfx-rs developers
 Source: https://github.com/gfx-rs/wgpu
-Source archive: https://crates.io/api/v1/crates/wgpu-hal/29.0.4/download
+Source archive: https://crates.io/api/v1/crates/wgpu-hal/30.0.2/download
 License text IDs: a6cba85bc92e0cff, dc0d97139e820581
 
-wgpu-naga-bridge 29.0.4
+wgpu-naga-bridge 30.0.2
 Declared license: MIT OR Apache-2.0
 Authors: gfx-rs developers
 Source: https://github.com/gfx-rs/wgpu
-Source archive: https://crates.io/api/v1/crates/wgpu-naga-bridge/29.0.4/download
+Source archive: https://crates.io/api/v1/crates/wgpu-naga-bridge/30.0.2/download
 License text IDs: a6cba85bc92e0cff, dc0d97139e820581
 
-wgpu-types 29.0.4
+wgpu-types 30.0.2
 Declared license: MIT OR Apache-2.0
 Authors: gfx-rs developers
 Source: https://github.com/gfx-rs/wgpu
-Source archive: https://crates.io/api/v1/crates/wgpu-types/29.0.4/download
+Source archive: https://crates.io/api/v1/crates/wgpu-types/30.0.2/download
 License text IDs: a6cba85bc92e0cff, dc0d97139e820581
 
 which 8.0.6
@@ -5886,11 +5599,11 @@ Source: https://github.com/yeslogic/fontconfig-rs
 Source archive: https://crates.io/api/v1/crates/yeslogic-fontconfig-sys/6.0.1/download
 License text IDs: 2ae0635fa25509f3
 
-yoke 0.8.3
+yoke 0.8.4
 Declared license: Unicode-3.0
 Authors: Manish Goregaokar <manishsmail@gmail.com>
 Source: https://github.com/unicode-org/icu4x
-Source archive: https://crates.io/api/v1/crates/yoke/0.8.3/download
+Source archive: https://crates.io/api/v1/crates/yoke/0.8.4/download
 License text IDs: f367c1b8e1aa2624
 
 yoke-derive 0.8.4
@@ -6026,18 +5739,18 @@ Source: https://github.com/unicode-org/icu4x
 Source archive: https://crates.io/api/v1/crates/zerotrie/0.2.5/download
 License text IDs: f367c1b8e1aa2624
 
-zerovec 0.11.8
+zerovec 0.11.9
 Declared license: Unicode-3.0
 Authors: The ICU4X Project Developers
 Source: https://github.com/unicode-org/icu4x
-Source archive: https://crates.io/api/v1/crates/zerovec/0.11.8/download
+Source archive: https://crates.io/api/v1/crates/zerovec/0.11.9/download
 License text IDs: f367c1b8e1aa2624
 
-zerovec-derive 0.11.6
+zerovec-derive 0.11.7
 Declared license: Unicode-3.0
 Authors: Manish Goregaokar <manishsmail@gmail.com>
 Source: https://github.com/unicode-org/icu4x
-Source archive: https://crates.io/api/v1/crates/zerovec-derive/0.11.6/download
+Source archive: https://crates.io/api/v1/crates/zerovec-derive/0.11.7/download
 License text IDs: f367c1b8e1aa2624
 
 zlib-rs 0.6.8
@@ -7461,34 +7174,6 @@ limitations under the License.
 LICENSE TEXT 058f01fe181608d0
 ========================================================================
 Copyright (c) 2015 The quick-error Developers
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-
-========================================================================
-LICENSE TEXT 0604d5817110dacc
-========================================================================
-MIT License
-
-Copyright (c) 2020 Scripta Qumranica Electronica
-
-Created by Bronson Brown-deVost
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -13303,36 +12988,6 @@ limitations under the License.
 
 
 ========================================================================
-LICENSE TEXT 4646dda6399fccb0
-========================================================================
-Copyright (c) 2024 Zhou Wei
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-
-========================================================================
 LICENSE TEXT 47d4e1803702728e
 ========================================================================
 Copyright (c) 2016-2025 Sean McArthur
@@ -14476,59 +14131,6 @@ LICENSE TEXT 54a744942eb3fa63
 
 
 ========================================================================
-LICENSE TEXT 54e1fd7bd53273e6
-========================================================================
-
---------------------------------------------------------------------------
-
-The original program, "bzip2", the associated library "libbzip2", and all
-documentation, are
-
-Copyright (C) 1996-2021 Julian R Seward.
-Copyright (C) 2019-2020 Federico Mena Quintero
-Copyright (C) 2021 Micah Snyder
-
-This Rust translation, "libbzip2-rs" is a derived work based on "bzip2" and
-"libbzip2", and is Copyright (C) 2024-2025 Trifecta Tech Foundation and contributors
-
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions
-are met:
-
-1. Redistributions of source code must retain the above copyright
-   notice, this list of conditions and the following disclaimer.
-
-2. The origin of this software must not be misrepresented; you must
-   not claim that you wrote the original software.  If you use this
-   software in a product, an acknowledgment in the product
-   documentation would be appreciated but is not required.
-
-3. Altered source versions must be plainly marked as such, and must
-   not be misrepresented as being the original software.
-
-4. The name of the author may not be used to endorse or promote
-   products derived from this software without specific prior written
-   permission.
-
-THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS
-OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
-ARE DISCLAIMED.  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
-DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE
-GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
-INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY,
-WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
-NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-Julian Seward, jseward@acm.org
-bzip2/libbzip2 version 1.1.0 of 6 September 2010
-
---------------------------------------------------------------------------
-
-
-========================================================================
 LICENSE TEXT 553fffcd9b1cb158
 ========================================================================
 Copyright 2015 Nicholas Allegra (comex).
@@ -14997,32 +14599,6 @@ SOFTWARE.
 
 
 ========================================================================
-LICENSE TEXT 5d1bf69a3993489f
-========================================================================
-MIT License
-
-Copyright (c) 2020 sval-rs
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-
-========================================================================
 LICENSE TEXT 5e05b024f653a5ce
 ========================================================================
 Copyright (c) 2017 Robert Grosse
@@ -15050,6 +14626,217 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
+
+========================================================================
+LICENSE TEXT 5f78a733701db49b
+========================================================================
+Copyright 2022 - 2025 Zed Industries, Inc.
+Copyright 2026 Longbridge.
+
+
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+
+   1. Definitions.
+
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+
+   END OF TERMS AND CONDITIONS
+
 
 ========================================================================
 LICENSE TEXT 60a7062291b01ba0
@@ -18255,32 +18042,6 @@ DEALINGS IN THE SOFTWARE.
 
 
 ========================================================================
-LICENSE TEXT 782a2a0d52424b8c
-========================================================================
-MIT License
-
-Copyright (c) 2019 Ashley Mannix
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-
-========================================================================
 LICENSE TEXT 799e9ca9d179295e
 ========================================================================
 MIT License
@@ -19304,32 +19065,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
-
-
-========================================================================
-LICENSE TEXT 88d1e3160df48926
-========================================================================
-The MIT License (MIT)
-
-Copyright (c) 2018 the rustasync developers
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
 
 
 ========================================================================
@@ -24777,40 +24512,6 @@ LICENSE TEXT c16f8dcf1a368b83
 
 
 ========================================================================
-LICENSE TEXT c23953d9deb0a331
-========================================================================
-BSD 3-Clause License
-
-Copyright (c) 2013, Jyun-Yan You
-All rights reserved.
-
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
-
-* Redistributions of source code must retain the above copyright notice, this
-  list of conditions and the following disclaimer.
-
-* Redistributions in binary form must reproduce the above copyright notice,
-  this list of conditions and the following disclaimer in the documentation
-  and/or other materials provided with the distribution.
-
-* Neither the name of the copyright holder nor the names of its
-  contributors may be used to endorse or promote products derived from
-  this software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
-FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
-OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-
-========================================================================
 LICENSE TEXT c27cb4df201e3f85
 ========================================================================
 MIT License
@@ -25468,36 +25169,6 @@ THE SOFTWARE.
 
 
 ========================================================================
-LICENSE TEXT c8c6324cf2f0f076
-========================================================================
-Copyright (c) 2014-2025 Alex Crichton and Contributors
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-
-========================================================================
 LICENSE TEXT c962ee4d1d05ddc1
 ========================================================================
 Copyright 2012-2016 The Rust Project Developers.
@@ -25940,36 +25611,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ========================================================================
-LICENSE TEXT ce592787ff2321fe
-========================================================================
-Copyright (c) 2015-2017
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-
-========================================================================
 LICENSE TEXT ce7bc3499fee93d5
 ========================================================================
 Copyright (c) 2015-2018 The winapi-rs Developers
@@ -26404,33 +26045,6 @@ LICENSE TEXT cfc7749b96f63bd3
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
-
-
-========================================================================
-LICENSE TEXT cfdb7491dfa8800a
-========================================================================
-The MIT License (MIT)
-
-Copyright (c) 2014 Benjamin Sago
-Copyright (c) 2021-2022 The Nushell Project Developers
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
 
 
 ========================================================================
@@ -26981,32 +26595,6 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
    defend, and hold each Contributor harmless for any liability
    incurred by, or claims asserted against, such Contributor by reason
    of your accepting any such warranty or additional liability.
-
-
-========================================================================
-LICENSE TEXT d4a0afb0c4ac483f
-========================================================================
-MIT License
-
-Copyright (c) 2022 Austin Jones
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
 
 
 ========================================================================
@@ -27598,36 +27186,6 @@ LICENSE TEXT d8621ec2eee5b9ca
    limitations under the License.
 
 ========================================================================
-LICENSE TEXT d9771b8c6cf4426d
-========================================================================
-(C) Copyright 2016 Jethro G. Beekman
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
-
-
-========================================================================
 LICENSE TEXT da28ccc6b158fc2d
 ========================================================================
 Copyright (c) 2020 Andrew D. Straw
@@ -27661,48 +27219,6 @@ DEALINGS IN THE SOFTWARE.
 LICENSE TEXT db11fec9946737df
 ========================================================================
 MIT OR Apache-2.0
-
-========================================================================
-LICENSE TEXT dbe1fff0fb1314b6
-========================================================================
-Minimal-lexical is dual licensed under the Apache 2.0 license as well as the MIT
-license. See the LICENCE-MIT and the LICENCE-APACHE files for the licenses.
-
----
-
-`src/bellerophon.rs` is loosely based off the Golang implementation,
-found [here](https://github.com/golang/go/blob/b10849fbb97a2244c086991b4623ae9f32c212d0/src/strconv/extfloat.go).
-That code (used if the `compact` feature is enabled) is subject to a
-[3-clause BSD license](https://github.com/golang/go/blob/b10849fbb97a2244c086991b4623ae9f32c212d0/LICENSE):
-
-Copyright (c) 2009 The Go Authors. All rights reserved.
-
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are
-met:
-
-   * Redistributions of source code must retain the above copyright
-notice, this list of conditions and the following disclaimer.
-   * Redistributions in binary form must reproduce the above
-copyright notice, this list of conditions and the following disclaimer
-in the documentation and/or other materials provided with the
-distribution.
-   * Neither the name of Google Inc. nor the names of its
-contributors may be used to endorse or promote products derived from
-this software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
 
 ========================================================================
 LICENSE TEXT dc0d97139e820581
@@ -28567,30 +28083,6 @@ DEALINGS IN THE SOFTWARE.
 
 
 ========================================================================
-LICENSE TEXT eafbfa606bc005ed
-========================================================================
-Copyright (c) 2019 Eliza Weisman
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
-
-
-========================================================================
 LICENSE TEXT eba684204073ed71
 ========================================================================
 Apache License
@@ -28686,16 +28178,6 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 ========================================================================
-LICENSE TEXT ec82b96487e9e778
-========================================================================
-Licensed under the Apache License, Version 2.0 <LICENSE-APACHE or
-http://www.apache.org/licenses/LICENSE-2.0> or the MIT license
-<LICENSE-MIT or http://opensource.org/licenses/MIT>, at your
-option. All files in the project carrying such notice may not be
-copied, modified, or distributed except according to those terms.
-
-
-========================================================================
 LICENSE TEXT ecc269ef87fd38a1
 ========================================================================
 Copyright (c) 2016--2017
@@ -28750,36 +28232,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-
-========================================================================
-LICENSE TEXT ed60d479b8fd1f64
-========================================================================
-Copyright (c) 2021 Valuable Contributors
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
-ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
-TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
-SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
-IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
-DEALINGS IN THE SOFTWARE.
 
 
 ========================================================================
@@ -29340,17 +28792,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-
-
-========================================================================
-LICENSE TEXT f72143f7e9d9fb8b
-========================================================================
-Copyright 2020 The gpu-descriptor Project Developers
-
-Licensed under the Apache License, Version 2.0, <license/LICENSE-APACHE or
-http://apache.org/licenses/LICENSE-2.0> or the MIT license <license/LICENSE-MIT or
-http://opensource.org/licenses/MIT>, at your option. This file may not be
-copied, modified, or distributed except according to those terms.
 
 
 ========================================================================

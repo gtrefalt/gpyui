@@ -1,5 +1,5 @@
 //! Native Kit components. No Python callback is retained by this module.
-use crate::view::NativeView;
+use crate::{commands::parse_keystroke, view::NativeView};
 use gpui_kit::{
     component::{self as c, ActiveTheme, Disableable, Sizable},
     prelude::FluentBuilder,
@@ -126,7 +126,7 @@ fn valid_field(kind: &str, property: &str, value: &Value) -> bool {
         "size" => value
             .as_str()
             .is_some_and(|v| matches!(v, "small" | "medium" | "large")),
-        "key" => value.as_str().is_some_and(|s| Keystroke::parse(s).is_ok()),
+        "key" => value.as_str().is_some_and(|s| parse_keystroke(s).is_ok()),
         "name" => value.as_str().is_some_and(|s| {
             kind != "icon"
                 || (!s.is_empty()
@@ -188,11 +188,11 @@ fn valid_field(kind: &str, property: &str, value: &Value) -> bool {
                 value.is_boolean()
             }
             "calendar" | "date_picker" => value.as_str().is_some_and(|s| {
-                s.is_empty() || chrono::NaiveDate::parse_from_str(s, "%Y-%m-%d").is_ok()
+                s.is_empty() || jiff::civil::Date::strptime("%Y-%m-%d", s).is_ok()
             }),
             "time_field" => value
                 .as_str()
-                .is_some_and(|s| chrono::NaiveTime::parse_from_str(s, "%H:%M:%S").is_ok()),
+                .is_some_and(|s| jiff::civil::Time::strptime("%H:%M:%S", s).is_ok()),
             "color_picker" => value.as_str().is_some_and(|s| {
                 matches!(s.len(), 7 | 9)
                     && s.starts_with('#')
@@ -465,6 +465,20 @@ pub(crate) struct TableData {
 }
 
 impl TableData {
+    pub(crate) fn select_row(
+        state: &mut c::table::TableState<Self>,
+        row: usize,
+        cx: &mut Context<c::table::TableState<Self>>,
+    ) {
+        // Kit 0.11 decouples programmatic selection from scrolling.
+        let scroll = match state.selected_row() {
+            Some(previous) if row <= previous => ScrollStrategy::Top,
+            _ => ScrollStrategy::Bottom,
+        };
+        state.set_selected_row(row, cx);
+        state.vertical_scroll_handle.scroll_to_item(row, scroll);
+    }
+
     pub(crate) fn new(props: &Map<String, Value>, id: u64, view: WeakEntity<NativeView>) -> Self {
         let mut data = Self {
             columns: vec![],
@@ -636,7 +650,7 @@ impl NativeKit {
             ),
             NativeState::Calendar(s) => json!(date_string(s.read(cx).date())),
             NativeState::DatePicker(s) => json!(date_string(s.read(cx).date())),
-            NativeState::Time(s) => json!(s.read(cx).time().format("%H:%M:%S").to_string()),
+            NativeState::Time(s) => json!(s.read(cx).time().strftime("%H:%M:%S").to_string()),
             NativeState::Color(s) => {
                 use c::Colorize;
                 json!(s.read(cx).value().map(|v| v.to_hex()).unwrap_or_default())
@@ -749,7 +763,7 @@ impl NativeKit {
                 }),
             NativeState::Time(state) if property == "value" => state.update(cx, |state, cx| {
                 state.set_time(
-                    chrono::NaiveTime::parse_from_str(&p.s("value"), "%H:%M:%S").unwrap(),
+                    jiff::civil::Time::strptime("%H:%M:%S", p.s("value").as_str()).unwrap(),
                     window,
                     cx,
                 )
@@ -777,7 +791,7 @@ impl NativeKit {
                     .position(|ix| *ix == p.ix("value"));
                 if let Some(selected) = selected {
                     if state.selected_row() != Some(selected) {
-                        state.set_selected_row(selected, cx);
+                        TableData::select_row(state, selected, cx);
                     }
                 } else {
                     state.clear_selection(cx);
@@ -1259,7 +1273,7 @@ impl NativeKit {
                 .h_6()
                 .into_any_element(),
             "shimmer" => c::shimmer::ShimmerText::new(p.s("text")).into_any_element(),
-            "kbd" => c::kbd::Kbd::new(Keystroke::parse(&p.s("key")).expect("validated keystroke"))
+            "kbd" => c::kbd::Kbd::new(parse_keystroke(&p.s("key")).expect("validated keystroke"))
                 .into_any_element(),
             "collapsible" => c::collapsible::Collapsible::new()
                 .motion_id(eid)
@@ -1467,7 +1481,7 @@ pub(crate) fn date_value(value: &str) -> c::calendar::Date {
     c::calendar::Date::Single(if value.is_empty() {
         None
     } else {
-        Some(chrono::NaiveDate::parse_from_str(value, "%Y-%m-%d").unwrap())
+        Some(jiff::civil::Date::strptime("%Y-%m-%d", value).unwrap())
     })
 }
 pub(crate) fn date_string(date: c::calendar::Date) -> String {

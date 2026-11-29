@@ -94,6 +94,16 @@ pub(crate) fn validate_items(
     visit(entries, schema, 0, &mut 0)
 }
 
+pub(crate) fn parse_keystroke(value: &str) -> Result<Keystroke, InvalidKeystrokeError> {
+    let os = match std::env::consts::OS {
+        "macos" => OperatingSystem::Mac,
+        "windows" => OperatingSystem::Windows,
+        "linux" => OperatingSystem::Linux,
+        _ => OperatingSystem::Unknown,
+    };
+    Keystroke::parse_with_os(value, os)
+}
+
 pub(crate) fn add_schema(
     config: &UiConfig,
     schema: &mut HashMap<u64, ControlType>,
@@ -109,7 +119,7 @@ pub(crate) fn add_schema(
         }
         if !command.shortcut.is_empty() {
             if command.shortcut.split_whitespace().count() != 1
-                || Keystroke::parse(&command.shortcut).is_err()
+                || parse_keystroke(&command.shortcut).is_err()
             {
                 return Err("invalid command shortcut".into());
             }
