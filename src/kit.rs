@@ -1,6 +1,7 @@
 //! Native Kit components. No Python callback is retained by this module.
 use crate::{commands::parse_keystroke, view::NativeView};
 use gpui_kit::{
+    base::{LayoutDirection, LogicalStyledExt},
     component::{self as c, ActiveTheme, Disableable, Sizable},
     prelude::FluentBuilder,
     *,
@@ -941,7 +942,9 @@ impl NativeKit {
                     .id(eid)
                     .flex()
                     .gap_3()
-                    .when(self.kind == "row", |el| el.items_center())
+                    .when(self.kind == "row", |el| {
+                        el.flex_row_dir(cx).justify_flex_start().items_center()
+                    })
                     .when(self.kind != "row", |el| el.flex_col())
                     .when(self.kind == "scroll", |el| el.overflow_y_scroll()),
                 style,
@@ -1670,6 +1673,11 @@ pub(crate) fn apply_style<T: Styled + FluentBuilder>(
 ) -> T {
     el.when(style.contains_key("flex"), |el| el.min_w_0().min_h_0())
         .map(|mut el| {
+            let vertical_rtl = LayoutDirection::global(cx).is_rtl()
+                && matches!(
+                    el.style().flex_direction,
+                    Some(FlexDirection::Column | FlexDirection::ColumnReverse)
+                );
             for (key, value) in style {
                 el = match key.as_str() {
                     "width" => el.w(px(value.as_f64().unwrap() as f32)).flex_shrink_0(),
@@ -1693,15 +1701,17 @@ pub(crate) fn apply_style<T: Styled + FluentBuilder>(
                     "color" => el.text_color(color(value.as_str().unwrap(), cx)),
                     "align" => match value.as_str().unwrap() {
                         "center" => el.items_center(),
+                        "end" if vertical_rtl => el.items_start(),
                         "end" => el.items_end(),
                         "stretch" => el.items_stretch(),
+                        _ if vertical_rtl => el.items_end(),
                         _ => el.items_start(),
                     },
                     "justify" => match value.as_str().unwrap() {
                         "center" => el.justify_center(),
-                        "end" => el.justify_end(),
+                        "end" => el.justify_flex_end(),
                         "between" => el.justify_between(),
-                        _ => el.justify_start(),
+                        _ => el.justify_flex_start(),
                     },
                     _ => el,
                 };

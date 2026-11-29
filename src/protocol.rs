@@ -107,6 +107,7 @@ pub(crate) enum Command {
     Snapshot(u64),
     Theme(Box<crate::theme::NativeTheme>),
     ThemeSnapshot(u64),
+    Direction(crate::direction::Direction),
     Window(crate::windows::WindowCommand),
     Close,
     Notify {

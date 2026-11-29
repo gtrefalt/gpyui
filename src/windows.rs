@@ -138,7 +138,7 @@ impl WindowState {
         }
     }
 
-    pub fn snapshot(&self, window: &Window) -> Value {
+    pub fn snapshot(&self, window: &Window, cx: &App) -> Value {
         let bounds = window.bounds();
         let content = window.viewport_size();
         json!({"title":self.title, "width":f32::from(content.width),
@@ -146,6 +146,7 @@ impl WindowState {
             "y":f32::from(bounds.origin.y), "resizable":window.is_resizable(),
             "minimizable":window.is_minimizable(), "movable":self.config.movable,
             "min_width":self.config.min_width, "min_height":self.config.min_height,
-            "maximized":window.is_maximized(), "fullscreen":window.is_fullscreen()})
+            "maximized":window.is_maximized(), "fullscreen":window.is_fullscreen(),
+            "direction":if gpui_kit::base::LayoutDirection::global(cx).is_rtl() { "rtl" } else { "ltr" }})
     }
 }

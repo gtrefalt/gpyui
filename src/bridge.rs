@@ -175,6 +175,11 @@ impl Bridge {
         let config = crate::theme::parse(theme_json).map_err(PyValueError::new_err)?;
         self.send(Command::Theme(Box::new(config)))
     }
+    fn set_direction(&self, direction: &str) -> PyResult<()> {
+        let direction =
+            crate::direction::Direction::parse(direction).map_err(PyValueError::new_err)?;
+        self.send(Command::Direction(direction))
+    }
     fn theme_snapshot(&self, token: u64) -> PyResult<()> {
         self.send(Command::ThemeSnapshot(token))
     }
@@ -242,7 +247,7 @@ impl Bridge {
             serde_json::to_string(&events).map_err(|e| PyRuntimeError::new_err(e.to_string()))
         })
     }
-    #[pyo3(signature = (title, width, height, theme="light", theme_json=None, window_json=None))]
+    #[pyo3(signature = (title, width, height, theme="light", theme_json=None, window_json=None, direction="auto"))]
     #[allow(clippy::too_many_arguments)] // Keep the existing Python bridge signature compatible.
     fn run(
         &self,
@@ -253,7 +258,10 @@ impl Bridge {
         theme: &str,
         theme_json: Option<&str>,
         window_json: Option<&str>,
+        direction: &str,
     ) -> PyResult<()> {
+        let direction =
+            crate::direction::Direction::parse(direction).map_err(PyValueError::new_err)?;
         let theme_config = theme_json
             .map(crate::theme::parse)
             .transpose()
@@ -307,6 +315,7 @@ impl Bridge {
                     .with_http_client(Arc::new(http_client))
                     .run(move |cx| {
                         cx.set_global(image_assets);
+                        direction.apply(cx);
                         gpui_kit::init(cx);
                         gpui_kit::component::Theme::change(
                             if dark {

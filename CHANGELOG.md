@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Allow system, left-to-right, or right-to-left layout at startup and during
+  runtime. Rows and logical alignment follow the application direction, and
+  native editors retain focus and undo history when it changes.
+
 ## 0.7.0
 
 - Upgrade to GPUI Kit 0.11.0 and GPUI 0.3.14, including the matching native
