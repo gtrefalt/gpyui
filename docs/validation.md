@@ -11,10 +11,15 @@ Python keeps its existing date and time string formats. Dynamic command
 shortcuts use GPUI's runtime keybinding loader, and table selection still
 scrolls to reveal the selected row.
 
-On Debian 13/x86_64 with Rust 1.99.0 and Python 3.12.14, the Rust compile,
-strict Clippy, formatting, pure Python tests and strict documentation checks
-passed. The existing macOS Classic theme matches the new Kit source byte for
-byte. Platform wheel builds and the macOS 12 runtime check remain pending.
+On Debian 13/x86_64 with Rust 1.99.0 and Python 3.12.14, the locked Rust
+compile and extension build, strict Clippy, formatting, and strict documentation
+checks passed. The rebuilt extension passed **299 Python and bridge tests** and
+**28 native Linux/X11 tests** under Xvfb with Mesa software rendering. The overlay
+test waits for Kit's new dialog exit animation before clicking the sheet trigger.
+
+The existing macOS Classic theme matches the new Kit source byte for byte.
+Platform wheel builds, Wayland interaction, and the macOS 12 runtime check
+remain pending.
 
 ## Tables, inputs and command palette (0.6.1)
 
