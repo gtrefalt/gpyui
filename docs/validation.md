@@ -1,7 +1,20 @@
 # Validation
 
-Validation target: Debian 13, x86_64 Linux, Python 3.12.14, Rust 1.99.0,
+The 0.6.1 validation below used Debian 13, x86_64 Linux, Python 3.12.14, Rust 1.99.0,
 GPUI Kit 0.7.1 at the pinned git revision, GPUI snapshot 0.3.8.
+
+## Kit 0.11.0 / GPUI 0.3.14 development upgrade
+
+The development build pins the released Kit revision and uses its matching
+GPUI HTTP client snapshot. Rust uses Jiff for calendar and time state while
+Python keeps its existing date and time string formats. Dynamic command
+shortcuts use GPUI's runtime keybinding loader, and table selection still
+scrolls to reveal the selected row.
+
+On Debian 13/x86_64 with Rust 1.99.0 and Python 3.12.14, the Rust compile,
+strict Clippy, formatting, pure Python tests and strict documentation checks
+passed. The existing macOS Classic theme matches the new Kit source byte for
+byte. Platform wheel builds and the macOS 12 runtime check remain pending.
 
 ## Tables, inputs and command palette (0.6.1)
 

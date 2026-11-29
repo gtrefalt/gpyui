@@ -1,11 +1,11 @@
 {
   "zed": {
     "repository": "https://github.com/zed-industries/zed",
-    "revision": "279fe070bb389b79652e52065b2f001edcc0b11b"
+    "revision": "f126950f9d3b62666f97437ae5d4ccac2272c4db"
   },
   "gpui-kit": {
     "repository": "https://github.com/longbridge/gpui-kit",
-    "revision": "c1bda59e67f46266991a230ae94f749af496af2a"
+    "revision": "e97fe438129c5e4ccab504f2e6fafd9a4e396bba"
   },
   "nicegui": {
     "repository": "https://github.com/zauberzeug/nicegui",
@@ -17,8 +17,8 @@
   },
   "gpui-snapshot": {
     "package": "gpui-pre",
-    "version": "0.3.8",
-    "zed_revision": "279fe070bb389b79652e52065b2f001edcc0b11b",
-    "provenance": "[package.metadata.gpui-pre] in downloaded gpui-pre-0.3.8/Cargo.toml.orig"
+    "version": "0.3.14",
+    "zed_revision": "f126950f9d3b62666f97437ae5d4ccac2272c4db",
+    "provenance": "[package.metadata.gpui-pre] in downloaded gpui-pre-0.3.14/Cargo.toml.orig"
   }
 }

@@ -74,7 +74,7 @@ impl WindowConfig {
         let bounds = if let Some((x, y)) = self.position {
             Bounds::new(point(px(x), px(y)), size(px(width), px(height)))
         } else {
-            match WindowBounds::centered(size(px(width), px(height)), cx) {
+            match WindowBounds::centered(None, size(px(width), px(height)), cx) {
                 WindowBounds::Windowed(bounds) => bounds,
                 _ => unreachable!(),
             }

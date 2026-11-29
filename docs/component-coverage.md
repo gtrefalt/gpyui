@@ -14,7 +14,13 @@ Python: [workspace](https://github.com/gtrefalt/gpyui/blob/main/examples/workspa
 
 ## Release and upstream baseline
 
-The catalog describes **gpyui 0.6.1**, including Image, expanded window controls,
+The development backend targets **Kit 0.11.0 / GPUI 0.3.14** at
+[`e97fe438`](https://github.com/longbridge/gpui-kit/commit/e97fe438129c5e4ccab504f2e6fafd9a4e396bba).
+The coverage table below describes the **gpyui 0.6.1** Python API and its
+released upstream source references. Kit 0.11.0 includes GridLayout, which
+still requires Python bindings.
+
+Version 0.6.1 includes Image, expanded window controls,
 exact macOS Classic themes, keyed tables, richer inputs, MultiSelect and
 CommandPalette. These additions require version 0.6.1 or later.
 Verify the installed version before using those APIs. The 77-control count
