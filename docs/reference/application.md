@@ -78,7 +78,7 @@ Desktop transitions may complete after the snapshot command. See
 
 ## Layout direction
 
-`Application(direction="rtl")` starts a right-to-left interface. `app.direction`
+Since 0.8.0, `Application(direction="rtl")` starts a right-to-left interface. `app.direction`
 returns the requested setting. Assign `"ltr"`, `"rtl"`, or `"auto"` before
 startup or from a running callback. `"auto"` follows the system locale.
 `await app.window_snapshot()` reports the applied direction as `"ltr"` or `"rtl"`.

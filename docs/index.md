@@ -52,6 +52,7 @@ Python example. The documentation search indexes all component names.
     Version 0.6.1 includes Image, expanded window controls, exact macOS Classic
     themes, keyed tables, richer inputs, MultiSelect and CommandPalette.
     Version 0.7.0 updates the native backend to Kit 0.11.0 / GPUI 0.3.14.
+    Version 0.8.0 adds [application-wide layout direction](reference/application.md#layout-direction).
     The Python catalog still covers a subset of the Kit APIs.
     Table uses native virtualization; List currently renders all items. Linux/X11 is
     tested, and macOS/Windows wheels have native smoke tests. One window and
