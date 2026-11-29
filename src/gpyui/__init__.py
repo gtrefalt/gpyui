@@ -3,7 +3,9 @@
 from .application import Application, ApplicationClosedError
 from .commands import Command, CommandPalette, DropdownMenu, Menu, MenuSeparator
 from .controls import Button, Column, Control, Event, Label, TextInput
+from .diff import Diff
 from .forms import Field, Form, ValidationError
+from .grid_layout import GridArea, GridItem, GridLayout
 from .images import Image, ImageSource
 from .state import State
 from .themes import Theme
@@ -81,6 +83,10 @@ from .widgets import (
 )
 
 __all__ = [
+    "Diff",
+    "GridArea",
+    "GridItem",
+    "GridLayout",
     "CommandPalette",
     "MultiSelect",
     "TableColumn",

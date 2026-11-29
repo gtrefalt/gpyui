@@ -9,8 +9,8 @@
 - Pick up upstream fixes for editor and Markdown rendering, input method handling,
   and keyboard focus. Preserve Python date and time strings, dynamic shortcuts,
   and scrolling to reveal a programmatically selected table row.
-- The Python component catalog remains at 77 controls. GridLayout and Diff
-  bindings are planned for subsequent updates.
+- Add native GridLayout and GridItem for draggable, resizable dashboards with
+  restorable layouts, and Diff for virtualized patches and source previews.
 
 ## 0.6.1 — 2026-10-07
 

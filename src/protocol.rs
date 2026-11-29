@@ -150,6 +150,9 @@ pub(crate) fn schema(
                     children,
                 } => {
                     crate::kit::validate(kind, props)?;
+                    if kind == "diff" {
+                        crate::diff::patch(props["patch"].as_str().unwrap())?;
+                    }
                     if !children.is_empty()
                         && !matches!(
                             kind.as_str(),
@@ -168,11 +171,28 @@ pub(crate) fn schema(
                                 | "dialog"
                                 | "sheet"
                                 | "resizable"
+                                | "grid_layout"
+                                | "grid_item"
                                 | "form"
                                 | "field"
                         )
                     {
                         return Err(format!("{kind} does not accept children"));
+                    }
+                    if kind == "grid_layout" {
+                        let mut keys = HashSet::new();
+                        for child in children {
+                            let Control::Kit { kind, props, .. } = &child.control else {
+                                return Err("GridLayout accepts GridItem children".into());
+                            };
+                            if kind != "grid_item" {
+                                return Err("GridLayout accepts GridItem children".into());
+                            }
+                            let key = props["key"].as_str().ok_or("GridItem requires a key")?;
+                            if !keys.insert(key) {
+                                return Err("GridItem keys must be unique within a grid".into());
+                            }
+                        }
                     }
                     if kind == "form" {
                         let mut names = HashSet::new();

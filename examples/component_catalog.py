@@ -13,7 +13,18 @@ class Sample:
 
 
 GROUPS = {
-    "Layout": ("Column", "Row", "Container", "Scroll", "GroupBox", "Toolbar", "StatusBar", "Resizable"),
+    "Layout": (
+        "Column",
+        "Row",
+        "Container",
+        "Scroll",
+        "GroupBox",
+        "Toolbar",
+        "StatusBar",
+        "Resizable",
+        "GridLayout",
+        "GridItem",
+    ),
     "Text and buttons": (
         "Label",
         "Button",
@@ -49,6 +60,7 @@ GROUPS = {
         "Badge",
         "Avatar",
         "Image",
+        "Diff",
         "Markdown",
         "Html",
         "Bubble",
@@ -63,6 +75,34 @@ GROUPS = {
 DATA = '[["Mon", 12], ["Tue", 18], ["Wed", 15], ["Thu", 24], ["Fri", 28]]'
 
 SAMPLES = {
+    "GridLayout": Sample(
+        "Draggable dashboard panels with a restorable arrangement.",
+        """initial = [ui.GridArea("notes", col_span=6, row_span=3), ui.GridArea("status", col=6, col_span=6, row_span=2)]
+notes = ui.GridItem("notes", title="Notes", children=[ui.TextInput("Review Friday"), ui.Label("Drag the title to move this panel.")]).style(padding=8)
+status = ui.GridItem("status", title="Status", children=[ui.Tag("Ready", variant="success")]).style(padding=8)
+control = ui.GridLayout(initial, children=[notes, status])
+reset = ui.Button("Reset layout", on_click=lambda: setattr(control, "value", initial))""",
+        "Each GridItem key matches a GridArea ID. Coordinates are zero-based and row height is in rem. "
+        "GridLayout.value is a JSON-compatible list of areas. Save event.value from on_change and "
+        "assign it to restore the arrangement. on_select receives a key or None. "
+        "An item is rendered when an area with its key exists. Unmatched areas reserve space.",
+    ),
+    "GridItem": Sample(
+        "A keyed panel that holds existing Python controls.",
+        """control = ui.GridItem("tasks", title="Task", children=[ui.TextInput("Review the layout")]).style(padding=8)
+grid = ui.GridLayout([ui.GridArea("tasks", col_span=8, row_span=3)], children=[control])""",
+        "Give panels with editors a title so the header can move the panel and the editor can keep focus.",
+    ),
+    "Diff": Sample(
+        "Native virtualized viewer for unified patches and source files.",
+        r"""patch = "--- a/settings.py\n+++ b/settings.py\n@@ -1,2 +1,2 @@\n-timeout = 30\n+timeout = 60\n retries = 3\n"
+control = ui.Diff(patch, mode="split", context_lines=3).style(height=230, full_width=True)
+toggle = ui.Button("Switch view", on_click=lambda: setattr(control, "mode", "unified" if control.mode == "split" else "split"))""",
+        "Assign patch to replace a unified or Git patch. Pass source= and path= for an unchanged file. "
+        "on_selection receives a range dictionary or None with one-based lines and old/new sides. "
+        "on_file_expand and on_file_collapse receive a file path. Text payloads are limited to 2 MB.",
+        height=435,
+    ),
     "Form": Sample(
         "Native form layout with named fields, required indicators and Python validation.",
         'control = ui.Form(on_submit=lambda values: print(values), children=[ui.Field("Display name", name="name", control=ui.TextInput("Ada"), required=True, help="Shown to your teammates."), ui.Field("Notifications", name="notifications", control=ui.Switch("Desktop notifications", value=True))])\nsave = ui.Button(command=control.submit_command, variant="outline")',

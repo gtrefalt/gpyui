@@ -15,6 +15,27 @@ pub(crate) fn fields(kind: &str) -> Option<&'static [&'static str]> {
         "form" => &["label_layout", "columns", "label_width", "size", "error"],
         "field" => &["label", "name", "help", "required", "error", "col_span"],
         "resizable" => &["vertical"],
+        "grid_item" => &["key", "title"],
+        "grid_layout" => &[
+            "value",
+            "columns",
+            "row_height",
+            "draggable",
+            "resizable",
+            "prevent_collision",
+            "compaction",
+        ],
+        "diff" => &[
+            "patch",
+            "source",
+            "path",
+            "mode",
+            "context_lines",
+            "split_ratio",
+            "line_numbers",
+            "header_visible",
+            "soft_wrap",
+        ],
         "tree" => &["items", "value"],
         "markdown" | "html" => &["text"],
         "dialog" | "sheet" => &["title", "value"],
@@ -103,6 +124,21 @@ fn integer(value: &Value) -> bool {
 
 fn valid_field(kind: &str, property: &str, value: &Value) -> bool {
     match property {
+        "key" if kind == "grid_item" => value.as_str().is_some_and(crate::grid_layout::key),
+        "value" if kind == "grid_layout" => crate::grid_layout::areas(value).is_some(),
+        "columns" if kind == "grid_layout" => value.as_u64().is_some_and(|v| (1..=64).contains(&v)),
+        "row_height" => value.as_f64().is_some_and(|v| (0.5..=64.).contains(&v)),
+        "compaction" => matches!(value.as_str(), Some("none" | "vertical" | "horizontal")),
+        "draggable" | "resizable" | "prevent_collision" | "line_numbers" | "header_visible"
+        | "soft_wrap" => value.is_boolean(),
+        "patch" => value.as_str().is_some_and(|v| v.len() <= 2_000_000),
+        "source" if kind == "diff" => {
+            value.is_null() || value.as_str().is_some_and(|v| v.len() <= 2_000_000)
+        }
+        "path" => value.as_str().is_some_and(|v| !v.trim().is_empty()),
+        "mode" => matches!(value.as_str(), Some("unified" | "split")),
+        "context_lines" => value.is_null() || integer(value),
+        "split_ratio" => value.as_f64().is_some_and(|v| (0.1..=0.9).contains(&v)),
         "text" | "title" | "description" | "author" | "placeholder" | "href" | "label" | "help"
         | "error" | "loading_text" | "error_text" | "filter" => value.is_string(),
         "source" => crate::images::valid_source(value),
@@ -229,6 +265,9 @@ pub(crate) fn validate_property(
         || (kind == "tree" && property == "items")
         || (kind == "resizable" && property == "vertical")
         || (kind == "field" && property == "name")
+        || (kind == "grid_item" && property == "key")
+        || (kind == "grid_layout" && matches!(property, "columns" | "compaction"))
+        || (kind == "diff" && matches!(property, "source" | "path"))
     {
         return false;
     }
@@ -238,7 +277,7 @@ pub(crate) fn validate_property(
         return false;
     }
     let _ = initial;
-    true
+    kind != "diff" || property != "patch" || crate::diff::patch(value.as_str().unwrap()).is_ok()
 }
 
 pub(crate) fn validate(kind: &str, props: &Map<String, Value>) -> Result<(), String> {
@@ -251,6 +290,19 @@ pub(crate) fn validate(kind: &str, props: &Map<String, Value>) -> Result<(), Str
         return Err(format!("invalid properties for Kit {kind}"));
     }
     let p = Props(props);
+    if kind == "grid_layout"
+        && crate::grid_layout::areas(&props["value"])
+            .unwrap()
+            .iter()
+            .any(|area| {
+                area.col + area.col_span > p.ix("columns") || area.row + area.row_span > 4096
+            })
+    {
+        return Err("grid area extends beyond the grid".into());
+    }
+    if kind == "diff" && !props["source"].is_null() && !p.s("patch").is_empty() {
+        return Err("Diff accepts a patch or source text".into());
+    }
     if kind == "tree" && !p.s("value").is_empty() && !tree_has(&props["items"], &p.s("value")) {
         return Err("tree value must be an item ID".into());
     }
@@ -442,6 +494,8 @@ pub(crate) enum NativeState {
     Editor(Entity<c::input::EditorState>),
     Tree(Entity<c::tree::TreeState>),
     Resizable(Entity<c::ResizableState>),
+    GridLayout(Entity<c::grid_layout::GridLayoutState>),
+    Diff(Entity<c::diff::DiffState>),
 }
 
 pub(crate) struct NativeKit {
@@ -656,6 +710,7 @@ impl NativeKit {
                 json!(s.read(cx).value().map(|v| v.to_hex()).unwrap_or_default())
             }
             NativeState::Carousel(s) => json!(s.read(cx).selected_index().unwrap_or(0)),
+            NativeState::GridLayout(s) => json!(s.read(cx).areas()),
             _ => return self.props.get("value").cloned(),
         })
     }
@@ -669,6 +724,19 @@ impl NativeKit {
         self.props.insert(property.to_owned(), value);
         let p = Props(&self.props);
         match &self.state {
+            NativeState::GridLayout(state) => state.update(cx, |state, cx| match property {
+                "value" => state.set_areas(crate::grid_layout::areas(&p.0["value"]).unwrap(), cx),
+                "draggable" => state.set_draggable(p.b("draggable"), cx),
+                "resizable" => state.set_resizable(p.b("resizable"), cx),
+                "prevent_collision" => state.set_prevent_collision(p.b("prevent_collision"), cx),
+                _ => (),
+            }),
+            NativeState::Diff(state) => state.update(cx, |state, cx| match property {
+                "patch" => state.set_files(crate::diff::files(&p), cx),
+                "mode" => state.set_mode(crate::diff::mode(&p), cx),
+                "context_lines" => state.set_context_lines(crate::diff::context_lines(&p), cx),
+                _ => (),
+            }),
             NativeState::Palette(state) if matches!(property, "value" | "loading") => {
                 state.update(cx, |state, cx| {
                     if property == "value" {
@@ -888,6 +956,28 @@ impl NativeKit {
             "toolbar" => c::toolbar::Toolbar::new(eid)
                 .contents(children)
                 .into_any_element(),
+            "grid_item" => div()
+                .flex()
+                .flex_col()
+                .size_full()
+                .children(children)
+                .into_any_element(),
+            "diff" => {
+                let NativeState::Diff(state) = &self.state else {
+                    unreachable!()
+                };
+                apply_style(
+                    c::diff::Diff::new(state)
+                        .line_number(p.b("line_numbers"))
+                        .header_visible(p.b("header_visible"))
+                        .soft_wrap(p.b("soft_wrap"))
+                        .split_ratio(p.n("split_ratio"))
+                        .size_full(),
+                    style,
+                    cx,
+                )
+                .into_any_element()
+            }
             "resizable" => {
                 let NativeState::Resizable(state) = &self.state else {
                     unreachable!()

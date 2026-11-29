@@ -557,6 +557,10 @@ class Application:
                         "blur",
                         "sort",
                         "cancel",
+                        "select",
+                        "selection",
+                        "file_expand",
+                        "file_collapse",
                     }:
                         control = self._controls.get(event["id"])
                         if control is None:

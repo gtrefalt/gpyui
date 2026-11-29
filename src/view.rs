@@ -208,6 +208,52 @@ impl NativeView {
                     let p = Props(&props);
                     let id = node.id;
                     let state = match kind.as_str() {
+                        "grid_layout" => {
+                            use gpui_kit::component::grid_layout::GridLayoutEvent;
+                            let state = cx.new(|cx| crate::grid_layout::state(&p, cx));
+                            subscriptions.push(cx.subscribe_in(
+                                &state,
+                                window,
+                                move |view, _, event, _, cx| match event {
+                                    GridLayoutEvent::Change(areas) => {
+                                        view.change(id, json!(areas), cx)
+                                    }
+                                    GridLayoutEvent::Select(item) => {
+                                        view.event(id, "select", json!(item), cx)
+                                    }
+                                    _ => (),
+                                },
+                            ));
+                            NativeState::GridLayout(state)
+                        }
+                        "diff" => {
+                            use gpui_kit::component::diff::{DiffEvent, DiffState};
+                            let state = cx.new(|cx| {
+                                DiffState::new(crate::diff::files(&p), cx)
+                                    .with_mode(crate::diff::mode(&p))
+                                    .with_context_lines(crate::diff::context_lines(&p))
+                            });
+                            subscriptions.push(cx.subscribe_in(
+                                &state,
+                                window,
+                                move |view, _, event, _, cx| match event {
+                                    DiffEvent::SelectionChanged(range) => view.event(
+                                        id,
+                                        "selection",
+                                        json!(range.as_ref().map(crate::diff::selection)),
+                                        cx,
+                                    ),
+                                    DiffEvent::FileExpanded(path) => {
+                                        view.event(id, "file_expand", json!(path), cx)
+                                    }
+                                    DiffEvent::FileCollapsed(path) => {
+                                        view.event(id, "file_collapse", json!(path), cx)
+                                    }
+                                    _ => (),
+                                },
+                            ));
+                            NativeState::Diff(state)
+                        }
                         "slider" => {
                             use gpui_kit::component::slider::{
                                 SliderEvent, SliderState, SliderValue,
@@ -1347,6 +1393,25 @@ impl NativeView {
                     }))
                     .into_any_element()
             }
+            NativeControl::Kit(kit) if kit.kind == "grid_layout" => {
+                let NativeState::GridLayout(state) = &kit.state else {
+                    unreachable!()
+                };
+                let items = kit.children.iter().filter(|id| self.visible[id]).map(|id| {
+                    let NativeControl::Kit(item) = &self.controls[id] else {
+                        unreachable!()
+                    };
+                    let p = Props(&item.props);
+                    crate::grid_layout::item(
+                        state,
+                        p.s("key"),
+                        p.s("title"),
+                        self.render_control(*id, cx),
+                        cx,
+                    )
+                });
+                crate::grid_layout::render(id, state, Props(&kit.props).n("row_height"), items, cx)
+            }
             NativeControl::Kit(kit) if kit.kind == "form" => {
                 let fields = kit
                     .children
@@ -1395,7 +1460,7 @@ impl NativeView {
             ),
         };
         let element = if matches!(&self.controls[&id], NativeControl::Column(_))
-            || matches!(&self.controls[&id], NativeControl::Kit(k) if matches!(k.kind.as_str(), "row" | "container" | "scroll" | "form" | "field" | "image"))
+            || matches!(&self.controls[&id], NativeControl::Kit(k) if matches!(k.kind.as_str(), "row" | "container" | "scroll" | "form" | "field" | "image" | "diff"))
         {
             element
         } else {

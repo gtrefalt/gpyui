@@ -1,6 +1,6 @@
 ---
 name: gpyui
-description: Build native desktop applications in Python with gpyui and Longbridge GPUI Kit components. Use when creating or changing a gpyui app, choosing controls, composing layouts, binding State, handling events or asyncio, updating tables and charts, opening dialogs, styling, or managing application lifecycle. Includes verified Python contracts for all 77 controls and runnable recipes. Use the gpyui-design-guides skill for visible interface design. Rust GPUI Kit APIs are not automatically available in Python.
+description: Build native desktop applications in Python with gpyui and Longbridge GPUI Kit components. Use when creating or changing a gpyui app, choosing controls, composing layouts, binding State, handling events or asyncio, updating tables and charts, opening dialogs, styling, or managing application lifecycle. Includes verified Python contracts for all 80 controls and runnable recipes. Use the gpyui-design-guides skill for visible interface design. Rust GPUI Kit APIs are not automatically available in Python.
 ---
 
 # Build apps with gpyui
@@ -21,8 +21,8 @@ version's API before using these additions.
    Read [coverage and remaining APIs](references/coverage.md) when assessing
    parity or choosing features; it records released/unreleased APIs, the pinned
    upstream baseline and the roadmap. Version 0.6.1 uses
-   Kit 0.7.1 / GPUI 0.3.8. Diff/Speech have no Python bindings; the optional Speech
-   feature and GPUI Fast backend are not enabled.
+   Kit 0.7.1 / GPUI 0.3.8. The repository adds GridLayout, GridItem and Diff for 0.7.0. Speech and
+   GPUI Fast remain optional upstream features.
 2. Read [composition and component conventions](references/composition.md),
    then the relevant family in the [component index](references/components.md).
    The family references include every constructor field, event, fixed property,

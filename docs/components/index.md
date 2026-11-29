@@ -1,6 +1,6 @@
 # Components
 
-Browse all **77 Python controls**. Each page includes a native preview, an executable Python example, accepted properties and events. These are real GPUI/Kit controls, not browser replicas.
+Browse all **80 Python controls**. Each page includes a native preview, an executable Python example, accepted properties and events. These are real GPUI/Kit controls, not browser replicas.
 
 Use the site search to find a control by name. [Coverage and remaining APIs](../component-coverage.md) distinguishes the initial wrappers from full Kit parity.
 
@@ -86,6 +86,26 @@ Native status content composed in Python.
 **[Resizable](resizable.md)**
 
 Native draggable boundaries between panes.
+
+</div>
+
+<div class="component-card" markdown>
+
+[![Native GridLayout component](../screenshots/components/grid-layout.png?v=77b6f6241471)](grid-layout.md)
+
+**[GridLayout](grid-layout.md)**
+
+Draggable dashboard panels with a restorable arrangement.
+
+</div>
+
+<div class="component-card" markdown>
+
+[![Native GridItem component](../screenshots/components/grid-item.png?v=676b6629ec9e)](grid-item.md)
+
+**[GridItem](grid-item.md)**
+
+A keyed panel that holds existing Python controls.
 
 </div>
 
@@ -686,6 +706,16 @@ Native initials generated from a name.
 **[Image](image.md)**
 
 Full-color images decoded, cached and rendered natively.
+
+</div>
+
+<div class="component-card" markdown>
+
+[![Native Diff component](../screenshots/components/diff.png?v=40ad81529234)](diff.md)
+
+**[Diff](diff.md)**
+
+Native virtualized viewer for unified patches and source files.
 
 </div>
 

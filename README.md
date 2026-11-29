@@ -27,7 +27,7 @@ documentation for the animated walkthrough.
 
 ## Why gpyui?
 
-- **Native components:** 77 Python controls spanning inputs, images, tables, charts,
+- **Native components:** 80 Python controls spanning inputs, images, tables, charts,
   navigation, dialogs and feedback, backed by GPUI Kit.
 - **Python composition:** build layouts with `Column`, `Row`, containers and
   context managers, or pass an explicit tree of controls.
@@ -150,13 +150,14 @@ installs agent instructions.
 
 ## Project status
 
-gpyui is in early development, with 77 Python controls on `main`. This is basic
+gpyui is in early development, with 80 Python controls on `main`. This is basic
 catalog coverage; many upstream builder options and specialized APIs remain
 unbound. Version 0.6.1 includes Image, expanded window controls, exact macOS Classic
 themes, richer tables/inputs, MultiSelect and CommandPalette. Its backend pins
 GPUI Kit 0.7.1 and GPUI 0.3.8. Version 0.7.0 updates the backend to
 Kit 0.11.0 and GPUI 0.3.14.
-Diff/Speech have no Python bindings; optional Speech and GPUI Fast are not enabled.
+The unreleased GridLayout, GridItem and Diff bindings use native Kit components.
+Speech bindings and the optional Speech and GPUI Fast features remain pending.
 
 Applications currently use one window with dynamic children and visibility.
 Existing controls retain their native identity and editing state when moved or

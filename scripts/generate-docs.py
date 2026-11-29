@@ -25,6 +25,10 @@ import gpyui as ui
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = "https://github.com/gtrefalt/gpyui/blob/main/"
 FIELDS: dict[str, dict[str, tuple[Any, str, str]]] = {
+    "GridItem": {
+        "key": ("Required", "unique stable string key", "Constructor only"),
+        "title": ("", "str; optional drag handle label", "Assignment"),
+    },
     "Column": {"children": ((), "Iterable[Control]", "Composition")},
     "Label": {"text": ("", "str", "Assignment")},
     "TextInput": {"value": ("", "str", "Assignment"), "placeholder": ("", "str", "Assignment")},
@@ -105,6 +109,13 @@ def type_name(validator):
         "iso_time": "local time string",
         "hex_color": "RGB/RGBA hex string",
         "tree_items": "list[tree item]",
+        "grid_areas": "list[GridArea or area dict]",
+        "grid_columns": "integer 1–64",
+        "grid_row_height": "0.5–64 rem",
+        "diff_text": "str; up to 2 MB UTF-8",
+        "optional_source": "source str or None",
+        "context_lines": "nonnegative int or None",
+        "split_ratio": "number between 0.1 and 0.9",
     }
     if validator.__name__ == "validate":
         values = validator.__closure__[0].cell_contents
@@ -247,6 +258,10 @@ def component_page(name):
                 "click": "Native pointer or keyboard activation, with current input-value snapshots.",
                 "release": "Reports the slider value when the native drag is released.",
                 "resize": "Reports native panel sizes after a resize.",
+                "select": "Receives the selected grid item key or None.",
+                "selection": "Receives the Diff selection range or None when selection clears.",
+                "file_expand": "Receives the path of the expanded file.",
+                "file_collapse": "Receives the path of the collapsed file.",
                 "load": "Receives Event.value = {width, height, frames} after native decoding.",
                 "error": "Receives Event.value = an image loading/decoding error string; call reload() to retry.",
             }[event]
@@ -296,6 +311,9 @@ def generated_files():
         "Form",
         "Field",
         "Image",
+        "GridLayout",
+        "GridItem",
+        "Diff",
         *(cls.__name__ for cls in ui.widgets.COMPONENTS),
     }
     assert len(names) == len(set(names)) and set(names) == set(SAMPLES) == actual

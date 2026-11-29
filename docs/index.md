@@ -6,7 +6,7 @@ events in Python. [GPUI](https://www.gpui.rs/) and Kit retain the native window,
 rendering, focus, editing and component state in Rust.
 
 [Build your first app](guide/install.md){ .md-button .md-button--primary }
-[Explore 77 components](components/index.md){ .md-button }
+[Explore 80 components](components/index.md){ .md-button }
 
 ![Native trading workspace with a simulated market stream](screenshots/workspace-stream.gif)
 
@@ -48,7 +48,7 @@ Python example. The documentation search indexes all component names.
 
 !!! note "Current scope"
 
-    gpyui is in early development with 77 controls on `main` and native notifications.
+    gpyui is in early development with 80 controls on `main` and native notifications.
     Version 0.6.1 includes Image, expanded window controls, exact macOS Classic
     themes, keyed tables, richer inputs, MultiSelect and CommandPalette.
     Version 0.7.0 updates the native backend to Kit 0.11.0 / GPUI 0.3.14.
