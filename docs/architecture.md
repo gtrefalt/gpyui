@@ -4,8 +4,8 @@ gpyui is a published native desktop Python library. The initial source inspectio
 was completed on 2026-10-01; the current API includes 77 controls and the release
 version is 0.6.1, including Image, expanded window controls, exact macOS Classic
 themes, richer tables/inputs and command search. The released backend pins
-GPUI Kit 0.7.1 / GPUI 0.3.8. The development backend targets Kit 0.11.0 /
-GPUI 0.3.14. See [upstream-lock.json](upstream-lock.json) for the development pins.
+GPUI Kit 0.7.1 / GPUI 0.3.8. Version 0.7.0 targets Kit 0.11.0 / GPUI 0.3.14.
+See [upstream-lock.json](upstream-lock.json) for the exact pins.
 See [coverage and remaining APIs](component-coverage.md) for the source-reviewed
 baseline, release distinction and roadmap. The first-milestone analysis below
 records the bridge's original design decisions.

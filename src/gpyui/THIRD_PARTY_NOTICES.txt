@@ -1,6 +1,6 @@
 THIRD-PARTY LICENSE NOTICES
 
-Generated from Cargo.lock SHA256 4ea87d2cfe988d63c6563e211fb8ec568976b3649bc8398b35c83cccec48fa97.
+Generated from Cargo.lock SHA256 0324043094933579770c361b00db7e0f202509bfc4679a4b4bf8b3fda7967758.
 This inventory includes build-time, optional and platform-specific packages in the lockfile.
 Their inclusion here does not imply every package is compiled into every wheel.
 License terms below apply to their respective components, not to gpyui authors' own code.

@@ -3,7 +3,7 @@
 The 0.6.1 validation below used Debian 13, x86_64 Linux, Python 3.12.14, Rust 1.99.0,
 GPUI Kit 0.7.1 at the pinned git revision, GPUI snapshot 0.3.8.
 
-## Kit 0.11.0 / GPUI 0.3.14 development upgrade
+## Kit 0.11.0 / GPUI 0.3.14 upgrade (0.7.0)
 
 The development build pins the released Kit revision and uses its matching
 GPUI HTTP client snapshot. Rust uses Jiff for calendar and time state while

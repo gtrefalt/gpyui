@@ -154,7 +154,7 @@ gpyui is in early development, with 77 Python controls on `main`. This is basic
 catalog coverage; many upstream builder options and specialized APIs remain
 unbound. Version 0.6.1 includes Image, expanded window controls, exact macOS Classic
 themes, richer tables/inputs, MultiSelect and CommandPalette. Its backend pins
-GPUI Kit 0.7.1 and GPUI 0.3.8. The development backend targets
+GPUI Kit 0.7.1 and GPUI 0.3.8. Version 0.7.0 updates the backend to
 Kit 0.11.0 and GPUI 0.3.14.
 Diff/Speech have no Python bindings; optional Speech and GPUI Fast are not enabled.
 
