@@ -16,7 +16,8 @@ Python: [workspace](https://github.com/gtrefalt/gpyui/blob/main/examples/workspa
 
 **gpyui 0.7.0** targets **Kit 0.11.0 / GPUI 0.3.14** at
 [`e97fe438`](https://github.com/longbridge/gpui-kit/commit/e97fe438129c5e4ccab504f2e6fafd9a4e396bba).
-GridLayout, GridItem and Diff are unreleased Python bindings targeting 0.7.0.
+Version 0.7.0 adds GridLayout, GridItem and Diff. Version 0.8.0 adds
+[application-wide layout direction](reference/application.md#layout-direction).
 The earlier entries in the coverage table link to their original 0.6.1 source baseline.
 
 Version 0.6.1 includes Image, expanded window controls,
@@ -142,7 +143,7 @@ These are real gaps, not aliases to generic containers:
 | Existing families | Button/Avatar groups, image avatars, richer navigation/accordion items, date ranges/disabled-date rules, range sliders, controlled Popover/HoverCard lifecycle and complete builder options; Dialog/Sheet already expose open/close |
 | `input::editor`, `highlighter`, `history` | Language/LSP/completion providers, diagnostics, search/decorations and explicit undo/redo commands; editing/history already run natively |
 | Scroll, layout and styles | Horizontal/bidirectional scrolling, scroll handles, full grid/wrap/per-edge/max-size styling and broader native layout options |
-| Focus, accessibility and locale | General control focus/tab-order APIs, accessibility label/role overrides and Kit locale selection. Unreleased builds expose [application-wide layout direction](reference/application.md#layout-direction) |
+| Focus, accessibility and locale | General control focus/tab-order APIs, accessibility label/role overrides and Kit locale selection. Version 0.8.0 exposes [application-wide layout direction](reference/application.md#layout-direction) |
 | Notifications | Custom content/actions and fuller lifecycle/configuration; message/title/variant notifications are implemented |
 | `diff` | Annotation and decoration models, conflict-resolution APIs and programmatic navigation |
 | `grid_layout` | Responsive reflow and custom drag and resize handles |

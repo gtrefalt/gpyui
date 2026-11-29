@@ -156,7 +156,9 @@ unbound. Version 0.6.1 includes Image, expanded window controls, exact macOS Cla
 themes, richer tables/inputs, MultiSelect and CommandPalette. Its backend pins
 GPUI Kit 0.7.1 and GPUI 0.3.8. Version 0.7.0 updates the backend to
 Kit 0.11.0 and GPUI 0.3.14.
-The unreleased GridLayout, GridItem and Diff bindings use native Kit components.
+Version 0.7.0 adds GridLayout, GridItem and Diff. Version 0.8.0 adds native
+[right-to-left layout](https://gtrefalt.github.io/gpyui/reference/application/#layout-direction)
+with `Application(direction="rtl")` and live direction switching.
 Speech bindings and the optional Speech and GPUI Fast features remain pending.
 
 Applications currently use one window with dynamic children and visibility.

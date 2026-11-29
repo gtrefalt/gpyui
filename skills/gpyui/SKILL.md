@@ -10,19 +10,18 @@ focus, text editing and retained Kit component state. Python owns composition,
 application data and callbacks. Applications import `gpyui`; they do not manage
 GPUI entities, contexts, initialization or native threads themselves.
 
-These references describe **gpyui 0.6.1**, including Image, expanded window controls,
-exact macOS Classic themes, keyed tables, richer inputs, MultiSelect,
-CommandPalette and the Kit 0.7.1 / GPUI 0.3.8 backend. Verify the installed
-version's API before using these additions.
+These references describe **gpyui 0.8.0**, including the application-wide
+layout direction and the GridLayout, GridItem and Diff bindings from 0.7.0.
+The native backend uses Kit 0.11.0 and GPUI 0.3.14. Verify the installed API
+before using these additions.
 
 ## Workflow
 
 1. Read [setup and runtime](references/runtime.md) before creating an app.
    Read [coverage and remaining APIs](references/coverage.md) when assessing
    parity or choosing features; it records released/unreleased APIs, the pinned
-   upstream baseline and the roadmap. Version 0.6.1 uses
-   Kit 0.7.1 / GPUI 0.3.8. The repository adds GridLayout, GridItem and Diff for 0.7.0. Speech and
-   GPUI Fast remain optional upstream features.
+   upstream baseline and the roadmap. Speech and GPUI Fast remain optional
+   upstream features.
 2. Read [composition and component conventions](references/composition.md),
    then the relevant family in the [component index](references/components.md).
    The family references include every constructor field, event, fixed property,

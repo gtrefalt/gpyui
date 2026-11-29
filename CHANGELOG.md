@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.8.0
+
 - Allow system, left-to-right, or right-to-left layout at startup and during
   runtime. Rows and logical alignment follow the application direction, and
   native editors retain focus and undo history when it changes.
