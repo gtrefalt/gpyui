@@ -67,7 +67,7 @@ def test_macos_uses_kit_defaults_and_native_bundled_config(mode):
 
     assert (
         hashlib.sha256((root / "src/themes/macos-classic.json").read_bytes()).hexdigest()
-        == "d004038f480a44a68c82d82e08143bb0d919a1c9280524b68f8a9a9264c460dc"
+        == "f36b9b670b7e329139bf3a5118acbc49b877e3bfe8df96fa36d3d4ac3112e966"
     )
 
 

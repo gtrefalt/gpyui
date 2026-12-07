@@ -14,6 +14,10 @@ Python: [workspace](https://github.com/gtrefalt/gpyui/blob/main/examples/workspa
 
 ## Release and upstream baseline
 
+**gpyui 0.8.1** uses **Kit 0.13.0 / GPUI 0.3.16** at
+[`24bbe05a`](https://github.com/longbridge/gpui-kit/commit/24bbe05a8345e463355792e6d070f2269aec2e7a).
+It picks up the Windows RTL glyph-order fix without adding new Python controls.
+
 **gpyui 0.7.0** targets **Kit 0.11.0 / GPUI 0.3.14** at
 [`e97fe438`](https://github.com/longbridge/gpui-kit/commit/e97fe438129c5e4ccab504f2e6fafd9a4e396bba).
 Version 0.7.0 adds GridLayout, GridItem and Diff. Version 0.8.0 adds

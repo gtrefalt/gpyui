@@ -94,10 +94,6 @@ def assert_theme(actual, theme):
             resolved = actual["resolved_colors"][CLASSIC_COLOR_FIELDS[key]]
             assert_color(resolved, value)
             expected_alpha = value[7:].lower() if len(value) == 9 else "ff"
-            # Kit caps selection opacity at 30% dark / 40% light.
-            if key == "selection.background":
-                maximum = 0x4D if theme.mode == "dark" else 0x66
-                expected_alpha = f"{min(int(expected_alpha, 16), maximum):02x}"
             assert resolved[7:].lower() == expected_alpha
         # Use the pinned Kit schema unchanged. It consumes recognized syntax
         # entries but ignores dotted editor keys and comment.doc in its source.

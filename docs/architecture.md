@@ -178,12 +178,12 @@ The original investigation compared four repositories. The current backend
 snapshot and comparison revisions are recorded in
 [upstream-lock.json](upstream-lock.json).
 
-* GPUI Kit: `e97fe438129c5e4ccab504f2e6fafd9a4e396bba` (0.11.0).
-* Zed/GPUI: `f126950f9d3b62666f97437ae5d4ccac2272c4db`.
+* GPUI Kit: `24bbe05a8345e463355792e6d070f2269aec2e7a` (0.13.0).
+* Zed/GPUI: `344bcda06a42124147911e689684d48a8853ef6b`.
 * NiceGUI: `d0323a34fd87c51323e4fda60f6805d6fe8e329d`.
 * Flet: `0ec63ca849386be77831241f21b82a0cc8c13942`.
 
-GPUI Kit's workspace manifest pins the `gpui-pre-*` family to **exactly 0.3.14**.
+GPUI Kit's workspace manifest pins the `gpui-pre-*` family to **exactly 0.3.16**.
 The downloaded GPUI manifest's `[package.metadata.gpui-pre]` identifies the Zed
 revision above as the snapshot source. The matching HTTP client uses the same
 snapshot. Do not add a second,
@@ -212,9 +212,10 @@ than tutorials. The local clones contain the same paths.
 
 ## Verified native seam
 
-* [Kit facade and open_window](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/crates/kit/src/lib.rs):
-  `application`, `init`, `open_window` return the window and application entity;
-  the helper installs Base Root. Component initialization registers window state.
+* [Kit facade and open_window](https://github.com/longbridge/gpui-kit/blob/24bbe05a8345e463355792e6d070f2269aec2e7a/crates/kit/src/lib.rs):
+  `open_window` installs Base Root and returns a task with the window handle and
+  application entity. The Python bridge emits `ready` only after the task
+  succeeds. Component initialization registers window state.
 * [hello_world](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/examples/hello_world/src/main.rs):
   Button is a lightweight builder, re-created during Rust render, with stable ID.
 * [input example](https://github.com/longbridge/gpui-kit/blob/c1bda59e67f46266991a230ae94f749af496af2a/examples/input/src/main.rs):

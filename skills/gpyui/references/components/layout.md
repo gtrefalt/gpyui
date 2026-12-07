@@ -1,6 +1,6 @@
 # Layout
 
-Generated Python API reference from the repository (manifest version 0.8.0).
+Generated Python API reference from the repository (manifest version 0.8.1).
 Follows the repository manifest; check [release status and coverage](../coverage.md) against your installed version.
 
 ## Column

@@ -10,10 +10,9 @@ focus, text editing and retained Kit component state. Python owns composition,
 application data and callbacks. Applications import `gpyui`; they do not manage
 GPUI entities, contexts, initialization or native threads themselves.
 
-These references describe **gpyui 0.8.0**, including the application-wide
+These references describe **gpyui 0.8.1**, including the application-wide
 layout direction and the GridLayout, GridItem and Diff bindings from 0.7.0.
-The native backend uses Kit 0.11.0 and GPUI 0.3.14. Verify the installed API
-before using these additions.
+Version 0.8.1 uses Kit 0.13.0 and GPUI 0.3.16. Verify the installed API before using these additions.
 
 ## Workflow
 
