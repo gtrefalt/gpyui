@@ -1,5 +1,25 @@
 # Validation
 
+## Windows RTL glyph order (0.8.1)
+
+Kit 0.13.0 pins GPUI 0.3.16, which contains the
+[DirectWrite glyph-order fix](https://github.com/zed-industries/zed/pull/67281).
+This is a renderer change and does not imply full bidirectional caret or selection support.
+
+To verify [issue #29](https://github.com/gtrefalt/gpyui/issues/29) on Windows,
+build this checkout with `uv sync --locked`. Save the reporter's example as
+`dashboard.py` and run `uv run python dashboard.py` in both `direction="rtl"`
+and `direction="ltr"`. Check that the layout mirrors while the text remains joined
+and in reading order. Include mixed Latin and Persian text, numbers, and Arabic
+combining marks. Ubuntu/X11 uses a different renderer and cannot validate the
+Windows fix.
+
+For an automated Windows check, unpack the published
+[`gpui-pre-windows` 0.3.16 crate](https://crates.io/crates/gpui-pre-windows/0.3.16)
+and run `cargo test --locked --manifest-path gpui-pre-windows-0.3.16/Cargo.toml direct_write::tests`.
+These upstream tests check RTL run placement, mixed text, and line splitting.
+They complement, but do not replace, the dashboard check.
+
 The 0.6.1 validation below used Debian 13, x86_64 Linux, Python 3.12.14, Rust 1.99.0,
 GPUI Kit 0.7.1 at the pinned git revision, GPUI snapshot 0.3.8.
 

@@ -337,7 +337,7 @@ impl Bridge {
                             height,
                         );
                         let view_transport = transport.clone();
-                        match gpui_kit::open_window(options, cx, move |window, cx| {
+                        let opening = gpui_kit::open_window(options, cx, move |window, cx| {
                             window.set_window_title(&title);
                             cx.new(|cx| {
                                 crate::view::NativeView::new(
@@ -350,29 +350,38 @@ impl Bridge {
                                     cx,
                                 )
                             })
-                        }) {
-                            Ok((_, view)) => {
-                                let view = view.downgrade();
-                                cx.on_action(move |action: &crate::commands::InvokeCommand, cx| {
-                                    _ = view
-                                        .update(cx, |view, cx| view.invoke(action.id, None, cx));
-                                });
-                                if !transport.emit(json!({"event": "ready"})) {
-                                    cx.quit();
-                                }
-                                cx.on_window_closed(|cx, _| {
-                                    if cx.windows().is_empty() {
+                        });
+                        cx.spawn(async move |cx| {
+                            let opened = opening.await;
+                            cx.update(|cx| match opened {
+                                Ok((_, view)) => {
+                                    let view = view.downgrade();
+                                    cx.on_action(
+                                        move |action: &crate::commands::InvokeCommand, cx| {
+                                            _ = view.update(cx, |view, cx| {
+                                                view.invoke(action.id, None, cx)
+                                            });
+                                        },
+                                    );
+                                    cx.on_window_closed(|cx, _| {
+                                        if cx.windows().is_empty() {
+                                            cx.quit();
+                                        }
+                                    })
+                                    .detach();
+                                    cx.activate(true);
+                                    if !transport.emit(json!({"event": "ready"})) {
                                         cx.quit();
                                     }
-                                })
-                                .detach();
-                                cx.activate(true);
-                            }
-                            Err(error) => {
-                                transport.fail(format!("could not open native window: {error:#}"));
-                                cx.quit();
-                            }
-                        }
+                                }
+                                Err(error) => {
+                                    transport
+                                        .fail(format!("could not open native window: {error:#}"));
+                                    cx.quit();
+                                }
+                            });
+                        })
+                        .detach();
                     });
             }))
         });

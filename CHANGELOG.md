@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.8.1
+
+- Upgrade to GPUI Kit 0.13.0 and GPUI 0.3.16. The new Windows renderer
+  includes the upstream fix for reversed right-to-left glyphs ([#29](https://github.com/gtrefalt/gpyui/issues/29)).
+
 ## 0.8.0
 
 - Allow system, left-to-right, or right-to-left layout at startup and during
