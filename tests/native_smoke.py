@@ -3,6 +3,8 @@
 import asyncio
 import json
 import threading
+from contextlib import contextmanager
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from image_helpers import animated_gif, png
@@ -29,6 +31,31 @@ from gpyui import (
 
 message = State("Starting")
 observed = {}
+
+
+@contextmanager
+def hosted_image():
+    data = png(width=17, height=11)
+
+    class Handler(BaseHTTPRequestHandler):
+        def do_GET(self):
+            if self.path != "/preview.png":
+                self.send_error(404)
+                return
+            self.send_response(200)
+            self.send_header("Content-Type", "image/png")
+            self.send_header("Content-Length", str(len(data)))
+            self.end_headers()
+            self.wfile.write(data)
+
+    with ThreadingHTTPServer(("127.0.0.1", 0), Handler) as server:
+        worker = threading.Thread(target=server.serve_forever, daemon=True)
+        worker.start()
+        try:
+            yield f"http://127.0.0.1:{server.server_port}/preview.png"
+        finally:
+            server.shutdown()
+            worker.join()
 
 
 async def started():
@@ -201,6 +228,11 @@ async def started():
     preview.source = animated_gif()
     await asyncio.wait_for(image_loaded.wait(), 10)
     assert image_results[-1]["frames"] == 2
+    image_loaded.clear()
+    with hosted_image() as url:
+        preview.source = url
+        await asyncio.wait_for(image_loaded.wait(), 10)
+        assert image_results[-1] == {"width": 17, "height": 11, "frames": 1}
     preview.source = b"invalid image"
     await asyncio.wait_for(image_failed.wait(), 10)
     assert (await app.snapshot())[preview.id]["image"]["status"] == "error"
