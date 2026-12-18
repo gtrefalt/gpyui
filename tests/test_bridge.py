@@ -9,8 +9,8 @@ from gpyui._core import GPUI_KIT_REVISION, GPUI_VERSION, Bridge
 
 
 def test_dependency_identity():
-    assert GPUI_VERSION == "0.3.16"
-    assert GPUI_KIT_REVISION == "24bbe05a8345e463355792e6d070f2269aec2e7a"
+    assert GPUI_VERSION == "0.3.0"
+    assert GPUI_KIT_REVISION == "9c586e3a6ee147841a75aed97a33dcc8f47a870f"
 
 
 @pytest.mark.parametrize(

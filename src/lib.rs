@@ -17,8 +17,8 @@ fn _core(module: &Bound<'_, PyModule>) -> PyResult<()> {
     module.add_class::<bridge::Bridge>()?;
     module.add(
         "GPUI_KIT_REVISION",
-        "24bbe05a8345e463355792e6d070f2269aec2e7a",
+        "9c586e3a6ee147841a75aed97a33dcc8f47a870f",
     )?;
-    module.add("GPUI_VERSION", "0.3.16")?;
+    module.add("GPUI_VERSION", "0.3.0")?;
     Ok(())
 }
