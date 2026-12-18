@@ -6,13 +6,19 @@ The migration pins the Kit 1.0.0 tag and uses its native HTTP adapter at the
 same revision. That adapter implements standalone GPUI's HTTP client trait,
 so remote images do not depend on the old `gpui-pre` snapshot.
 
-Before merging, verify an HTTP image loads and emits its normal completion
-event, and a failed request can be retried. On Windows, also repeat the mixed
-Persian/Latin glyph-order check below. In a native window, paste LF and CRLF
-text into a single-line input, check arrow direction on both numeric and
-Persian lines in RTL layout, and compare copied whole words from Diff
-(Arabic, Hebrew, Korean, Greek, and English). The Python Diff selection event
-contains line ranges only, so it cannot stand in for the clipboard check.
+The [Windows x64 installed-wheel smoke test](https://github.com/gtrefalt/gpyui/actions/runs/50255998694)
+passed on the migration PR. It opened a native window, loaded a 17 × 11 PNG
+from a loopback HTTP server, and verified the completion event and image
+dimensions. It also checked recovery from invalid local image bytes. It did
+not check retry after a failed HTTP request, HTTPS, or Windows text behavior.
+
+Before tagging, verify HTTP failure and retry separately, and repeat the
+mixed Persian/Latin glyph-order check below on the new backend. In a native
+window, paste LF and CRLF text into a single-line input, check arrow
+direction on numeric and Persian lines in RTL layout, and compare copied
+whole words from Diff (Arabic, Hebrew, Korean, Greek, and English). The
+Python Diff selection event contains line ranges only, so it cannot stand
+in for the clipboard check.
 
 ## Windows RTL glyph order (0.8.1)
 
