@@ -6,6 +6,7 @@ import threading
 from contextlib import contextmanager
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from queue import SimpleQueue
 
 from image_helpers import animated_gif, png
 
@@ -36,10 +37,18 @@ observed = {}
 @contextmanager
 def hosted_image():
     data = png(width=17, height=11)
+    retry_ready = threading.Event()
+    retry_responses = SimpleQueue()
 
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
-            if self.path != "/preview.png":
+            if self.path == "/retry.png":
+                status = 200 if retry_ready.is_set() else 503
+                retry_responses.put(status)
+                if status == 503:
+                    self.send_error(status)
+                    return
+            elif self.path != "/preview.png":
                 self.send_error(404)
                 return
             self.send_response(200)
@@ -52,7 +61,7 @@ def hosted_image():
         worker = threading.Thread(target=server.serve_forever, daemon=True)
         worker.start()
         try:
-            yield f"http://127.0.0.1:{server.server_port}/preview.png"
+            yield f"http://127.0.0.1:{server.server_port}", retry_ready, retry_responses
         finally:
             server.shutdown()
             worker.join()
@@ -229,10 +238,37 @@ async def started():
     await asyncio.wait_for(image_loaded.wait(), 10)
     assert image_results[-1]["frames"] == 2
     image_loaded.clear()
-    with hosted_image() as url:
-        preview.source = url
+    with hosted_image() as (url, retry_ready, retry_responses):
+        preview.source = f"{url}/preview.png"
         await asyncio.wait_for(image_loaded.wait(), 10)
         assert image_results[-1] == {"width": 17, "height": 11, "frames": 1}
+
+        retry_loaded = asyncio.Event()
+        retry_failed = asyncio.Event()
+        retry_results = []
+
+        def loaded_retry(event):
+            retry_results.append(event.value)
+            retry_loaded.set()
+
+        retry = Image(f"{url}/retry.png", on_load=loaded_retry, on_error=lambda: retry_failed.set()).style(
+            width=60, height=30
+        )
+        app.add(retry)
+        await asyncio.wait_for(retry_failed.wait(), 10)
+        assert retry_responses.get_nowait() == 503
+        assert not retry_results
+        assert (await app.snapshot())[retry.id]["image"]["status"] == "error"
+
+        retry_ready.set()
+        retry.reload()
+        await asyncio.wait_for(retry_loaded.wait(), 10)
+        assert retry_responses.get_nowait() == 200
+        assert retry_results == [{"width": 17, "height": 11, "frames": 1}]
+        assert (await app.snapshot())[retry.id]["image"]["status"] == "loaded"
+        retry.dispose()
+        assert retry.id not in await app.snapshot()
+    image_failed.clear()
     preview.source = b"invalid image"
     await asyncio.wait_for(image_failed.wait(), 10)
     assert (await app.snapshot())[preview.id]["image"]["status"] == "error"
