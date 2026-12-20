@@ -160,7 +160,7 @@ Version 0.7.0 adds GridLayout, GridItem and Diff. Version 0.8.0 adds native
 [right-to-left layout](https://gtrefalt.github.io/gpyui/reference/application/#layout-direction)
 with `Application(direction="rtl")` and live direction switching. Version 0.8.1
 uses Kit 0.13.0 and GPUI 0.3.16, which includes the Windows RTL glyph-order fix.
-The pending Kit 1.0 migration switches the development backend to standalone GPUI 0.3.0.
+Version 0.9.0 switches to GPUI Kit 1.0.0 and standalone GPUI 0.3.0.
 Speech bindings and the optional Speech and GPUI Fast features remain pending.
 
 Applications currently use one window with dynamic children and visibility.

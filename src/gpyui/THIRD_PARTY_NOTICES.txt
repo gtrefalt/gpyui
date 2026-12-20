@@ -1,6 +1,6 @@
 THIRD-PARTY LICENSE NOTICES
 
-Generated from Cargo.lock SHA256 38cb4953011021ff46385a240713a2112730b9f50ab7885e43118ab8a40327b7.
+Generated from Cargo.lock SHA256 08466bdb5bea9ac0f44d8eebcf56ef2fd97a6b6c1059d5c34d3c4970db8c7ac7.
 This inventory includes build-time, optional and platform-specific packages in the lockfile.
 Their inclusion here does not imply every package is compiled into every wheel.
 License terms below apply to their respective components, not to gpyui authors' own code.
@@ -2126,7 +2126,7 @@ Declared license: MIT OR Apache-2.0
 Authors: Robert Bragg <robert@sixbynine.org>
 Source: https://github.com/jni-rs/jni-sys
 Source archive: https://crates.io/api/v1/crates/jni-sys-macros/0.4.1/download
-License text IDs: 1d85bd754b04ceec
+License text IDs: 1d85bd754b04ceec, c6596eb7be8581c1
 
 jobserver 0.1.36
 Declared license: MIT OR Apache-2.0
@@ -2308,14 +2308,14 @@ Declared license: MIT OR Apache-2.0
 Authors: Nicolas Silva <nical@fastmail.com>
 Source: https://github.com/nical/lyon
 Source archive: https://crates.io/api/v1/crates/lyon_geom/1.0.20/download
-License text IDs: 80f275e90d799911
+License text IDs: 80f275e90d799911, 216486f29671a426
 
 lyon_path 1.0.19
 Declared license: MIT OR Apache-2.0
 Authors: Nicolas Silva <nical@fastmail.com>
 Source: https://github.com/nical/lyon
 Source archive: https://crates.io/api/v1/crates/lyon_path/1.0.19/download
-License text IDs: 80f275e90d799911
+License text IDs: 80f275e90d799911, 216486f29671a426
 
 mac 0.1.1
 Declared license: MIT/Apache-2.0
@@ -2497,7 +2497,7 @@ Declared license: MIT OR Apache-2.0
 Authors: The Rust Windowing contributors
 Source: https://github.com/rust-mobile/ndk
 Source archive: https://crates.io/api/v1/crates/ndk-sys/0.6.0+11769913/download
-License text IDs: 508a77d2e7b51d98
+License text IDs: 508a77d2e7b51d98, c71d239df91726fc
 
 new_debug_unreachable 1.0.6
 Declared license: MIT

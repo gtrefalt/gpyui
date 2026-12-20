@@ -56,6 +56,13 @@ jobs:
           python scripts/wheel-ci.py install
       - name: Check native window and HTTP image handling
         run: python scripts/wheel-ci.py native
+      - name: Save the tested Windows wheel for manual validation
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-candidate-wheel-${{ github.event.pull_request.head.sha }}
+          path: dist/*.whl
+          if-no-files-found: error
+          retention-days: 7
       - uses: actions/upload-artifact@v4
         if: always()
         with:
