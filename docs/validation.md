@@ -1,6 +1,6 @@
 # Validation
 
-## Kit 1.0 migration (unreleased)
+## Kit 1.0 migration (0.9.0 candidate)
 
 The migration pins the Kit 1.0.0 tag and uses its native HTTP adapter at the
 same revision. That adapter implements standalone GPUI's HTTP client trait,
@@ -10,15 +10,22 @@ The [Windows x64 installed-wheel smoke test](https://github.com/gtrefalt/gpyui/a
 passed on the migration PR. It opened a native window, loaded a 17 × 11 PNG
 from a loopback HTTP server, and verified the completion event and image
 dimensions. It also checked recovery from invalid local image bytes. It did
-not check retry after a failed HTTP request, HTTPS, or Windows text behavior.
+not check HTTPS or Windows text behavior. A separate
+[Windows installed-wheel run](https://github.com/gtrefalt/gpyui/actions/runs/50604325102)
+verified that reloading the same URL after HTTP 503 issued a fresh request and
+successfully loaded the PNG.
 
-Before tagging, verify HTTP failure and retry separately, and repeat the
-mixed Persian/Latin glyph-order check below on the new backend. In a native
-window, paste LF and CRLF text into a single-line input, check arrow
-direction on numeric and Persian lines in RTL layout, and compare copied
-whole words from Diff (Arabic, Hebrew, Korean, Greek, and English). The
-Python Diff selection event contains line ranges only, so it cannot stand
-in for the clipboard check.
+Before tagging, download and unzip the `windows-candidate-wheel-<commit>`
+artifact from the passing **Windows native PR checks** run for the release PR.
+Install the wheel on Windows x64 in a clean CPython 3.12+ environment. Run the
+reporter's dashboard from below with that environment's Python, not from a
+source checkout that could shadow the wheel. Repeat the mixed Persian/Latin
+glyph-order check on the new backend. In a native window, paste LF and CRLF text
+into a single-line input, check arrow direction on numeric and Persian lines in
+RTL layout, and compare copied whole words from Diff (Arabic, Hebrew, Korean,
+Greek, and English). The Python Diff selection event contains line ranges only,
+so it cannot stand in for the clipboard check. Record the exact wheel and
+Windows version with the results.
 
 ## Windows RTL glyph order (0.8.1)
 

@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+## 0.9.0
+
+- Upgrade to GPUI Kit 1.0.0 and standalone GPUI 0.3.0, replacing the previous
+  GPUI snapshot backend. Remote images use Kit's matching native HTTP adapter.
+- Pick up upstream fixes for double-click word selection in Diff, multiline
+  paste into single-line inputs, and arrow-key direction on mixed-script RTL lines.
+- Add a Windows installed-wheel check for loading an HTTP image and retrying the
+  same URL after a transient HTTP error.
+
 ## 0.8.1
 
 - Upgrade to GPUI Kit 0.13.0 and GPUI 0.3.16. The new Windows renderer
