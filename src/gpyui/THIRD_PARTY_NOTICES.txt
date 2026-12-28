@@ -1,6 +1,6 @@
 THIRD-PARTY LICENSE NOTICES
 
-Generated from Cargo.lock SHA256 38cb4953011021ff46385a240713a2112730b9f50ab7885e43118ab8a40327b7.
+Generated from Cargo.lock SHA256 b964718fb882a8ea83231958b30c39b30134b9e9f06219da8715d7e0c88465f5.
 This inventory includes build-time, optional and platform-specific packages in the lockfile.
 Their inclusion here does not imply every package is compiled into every wheel.
 License terms below apply to their respective components, not to gpyui authors' own code.
@@ -1400,130 +1400,130 @@ Source: https://github.com/zed-industries/gpui
 Source archive: https://crates.io/api/v1/crates/gpui/0.3.0/download
 License text IDs: 752daf2fb234ca4a
 
-gpui-base 1.0.0
+gpui-base 1.2.0
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/longbridge/gpui-kit
-Git source: git+https://github.com/longbridge/gpui-kit?rev=9c586e3a6ee147841a75aed97a33dcc8f47a870f#9c586e3a6ee147841a75aed97a33dcc8f47a870f
+Git source: git+https://github.com/longbridge/gpui-kit?rev=418ca9386eed10fc33e1d2bf778fb987180366b5#418ca9386eed10fc33e1d2bf778fb987180366b5
 License text IDs: d1b0449e5478c574
 
-gpui-component 1.0.0
+gpui-component 1.2.0
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/longbridge/gpui-kit
-Git source: git+https://github.com/longbridge/gpui-kit?rev=9c586e3a6ee147841a75aed97a33dcc8f47a870f#9c586e3a6ee147841a75aed97a33dcc8f47a870f
+Git source: git+https://github.com/longbridge/gpui-kit?rev=418ca9386eed10fc33e1d2bf778fb987180366b5#418ca9386eed10fc33e1d2bf778fb987180366b5
 License text IDs: d1b0449e5478c574
 
-gpui-component-macros 1.0.0
+gpui-component-macros 1.2.0
 Declared license: Apache-2.0
 Authors:
-Source: git+https://github.com/longbridge/gpui-kit?rev=9c586e3a6ee147841a75aed97a33dcc8f47a870f#9c586e3a6ee147841a75aed97a33dcc8f47a870f
-Git source: git+https://github.com/longbridge/gpui-kit?rev=9c586e3a6ee147841a75aed97a33dcc8f47a870f#9c586e3a6ee147841a75aed97a33dcc8f47a870f
+Source: git+https://github.com/longbridge/gpui-kit?rev=418ca9386eed10fc33e1d2bf778fb987180366b5#418ca9386eed10fc33e1d2bf778fb987180366b5
+Git source: git+https://github.com/longbridge/gpui-kit?rev=418ca9386eed10fc33e1d2bf778fb987180366b5#418ca9386eed10fc33e1d2bf778fb987180366b5
 License text IDs: d1b0449e5478c574
 
-gpui-fast 0.1.23
+gpui-fast 0.1.25
 Declared license: Apache-2.0
 Authors: Longbridge
 Source: https://github.com/longbridge/gpui-fast
-Source archive: https://crates.io/api/v1/crates/gpui-fast/0.1.23/download
+Source archive: https://crates.io/api/v1/crates/gpui-fast/0.1.25/download
 License text IDs: 5f78a733701db49b
 
-gpui-fast-apple 0.1.23
+gpui-fast-apple 0.1.25
 Declared license: Apache-2.0
 Authors: Longbridge
 Source: https://github.com/longbridge/gpui-fast
-Source archive: https://crates.io/api/v1/crates/gpui-fast-apple/0.1.23/download
+Source archive: https://crates.io/api/v1/crates/gpui-fast-apple/0.1.25/download
 License text IDs: 5f78a733701db49b
 
-gpui-fast-d3d11 0.1.23
+gpui-fast-d3d11 0.1.25
 Declared license: Apache-2.0
 Authors: Longbridge
 Source: https://github.com/longbridge/gpui-fast
-Source archive: https://crates.io/api/v1/crates/gpui-fast-d3d11/0.1.23/download
+Source archive: https://crates.io/api/v1/crates/gpui-fast-d3d11/0.1.25/download
 License text IDs: 5f78a733701db49b
 
-gpui-fast-ios 0.1.23
+gpui-fast-ios 0.1.25
 Declared license: Apache-2.0
 Authors: Longbridge
 Source: https://github.com/longbridge/gpui-fast
-Source archive: https://crates.io/api/v1/crates/gpui-fast-ios/0.1.23/download
+Source archive: https://crates.io/api/v1/crates/gpui-fast-ios/0.1.25/download
 License text IDs: 5f78a733701db49b
 
-gpui-fast-linux 0.1.23
+gpui-fast-linux 0.1.25
 Declared license: Apache-2.0
 Authors: Longbridge
 Source: https://github.com/longbridge/gpui-fast
-Source archive: https://crates.io/api/v1/crates/gpui-fast-linux/0.1.23/download
+Source archive: https://crates.io/api/v1/crates/gpui-fast-linux/0.1.25/download
 License text IDs: 5f78a733701db49b
 
-gpui-fast-macos 0.1.23
+gpui-fast-macos 0.1.25
 Declared license: Apache-2.0
 Authors: Longbridge
 Source: https://github.com/longbridge/gpui-fast
-Source archive: https://crates.io/api/v1/crates/gpui-fast-macos/0.1.23/download
+Source archive: https://crates.io/api/v1/crates/gpui-fast-macos/0.1.25/download
 License text IDs: 5f78a733701db49b
 
-gpui-fast-macros 0.1.23
+gpui-fast-macros 0.1.25
 Declared license: Apache-2.0
 Authors: Longbridge
 Source: https://github.com/longbridge/gpui-fast
-Source archive: https://crates.io/api/v1/crates/gpui-fast-macros/0.1.23/download
+Source archive: https://crates.io/api/v1/crates/gpui-fast-macros/0.1.25/download
 License text IDs: 5f78a733701db49b
 
-gpui-fast-platform 0.1.23
+gpui-fast-platform 0.1.25
 Declared license: Apache-2.0
 Authors: Longbridge
 Source: https://github.com/longbridge/gpui-fast
-Source archive: https://crates.io/api/v1/crates/gpui-fast-platform/0.1.23/download
+Source archive: https://crates.io/api/v1/crates/gpui-fast-platform/0.1.25/download
 License text IDs: 5f78a733701db49b
 
-gpui-fast-scheduler 0.1.23
+gpui-fast-scheduler 0.1.25
 Declared license: Apache-2.0
 Authors: Longbridge
 Source: https://github.com/longbridge/gpui-fast
-Source archive: https://crates.io/api/v1/crates/gpui-fast-scheduler/0.1.23/download
+Source archive: https://crates.io/api/v1/crates/gpui-fast-scheduler/0.1.25/download
 License text IDs: 5f78a733701db49b
 
-gpui-fast-web 0.1.23
+gpui-fast-web 0.1.25
 Declared license: Apache-2.0
 Authors: Longbridge
 Source: https://github.com/longbridge/gpui-fast
-Source archive: https://crates.io/api/v1/crates/gpui-fast-web/0.1.23/download
+Source archive: https://crates.io/api/v1/crates/gpui-fast-web/0.1.25/download
 License text IDs: 5f78a733701db49b
 
-gpui-fast-wgpu 0.1.23
+gpui-fast-wgpu 0.1.25
 Declared license: Apache-2.0
 Authors: Longbridge
 Source: https://github.com/longbridge/gpui-fast
-Source archive: https://crates.io/api/v1/crates/gpui-fast-wgpu/0.1.23/download
+Source archive: https://crates.io/api/v1/crates/gpui-fast-wgpu/0.1.25/download
 License text IDs: 5f78a733701db49b
 
-gpui-fast-windows 0.1.23
+gpui-fast-windows 0.1.25
 Declared license: Apache-2.0
 Authors: Longbridge
 Source: https://github.com/longbridge/gpui-fast
-Source archive: https://crates.io/api/v1/crates/gpui-fast-windows/0.1.23/download
+Source archive: https://crates.io/api/v1/crates/gpui-fast-windows/0.1.25/download
 License text IDs: 5f78a733701db49b
 
-gpui-kit 1.0.0
+gpui-kit 1.2.0
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/longbridge/gpui-kit
-Git source: git+https://github.com/longbridge/gpui-kit?rev=9c586e3a6ee147841a75aed97a33dcc8f47a870f#9c586e3a6ee147841a75aed97a33dcc8f47a870f
+Git source: git+https://github.com/longbridge/gpui-kit?rev=418ca9386eed10fc33e1d2bf778fb987180366b5#418ca9386eed10fc33e1d2bf778fb987180366b5
 License text IDs: d1b0449e5478c574, 8a9ccf144b2d5bf5
 
-gpui-kit-assets 1.0.0
+gpui-kit-assets 1.2.0
 Declared license: Apache-2.0
 Authors:
 Source: https://github.com/longbridge/gpui-kit
-Git source: git+https://github.com/longbridge/gpui-kit?rev=9c586e3a6ee147841a75aed97a33dcc8f47a870f#9c586e3a6ee147841a75aed97a33dcc8f47a870f
+Git source: git+https://github.com/longbridge/gpui-kit?rev=418ca9386eed10fc33e1d2bf778fb987180366b5#418ca9386eed10fc33e1d2bf778fb987180366b5
 License text IDs: b495047bd93a9b06
 
-gpui-kit-native-http 1.0.0
+gpui-kit-native-http 1.2.0
 Declared license: None
 Authors:
-Source: git+https://github.com/longbridge/gpui-kit?rev=9c586e3a6ee147841a75aed97a33dcc8f47a870f#9c586e3a6ee147841a75aed97a33dcc8f47a870f
-Git source: git+https://github.com/longbridge/gpui-kit?rev=9c586e3a6ee147841a75aed97a33dcc8f47a870f#9c586e3a6ee147841a75aed97a33dcc8f47a870f
+Source: git+https://github.com/longbridge/gpui-kit?rev=418ca9386eed10fc33e1d2bf778fb987180366b5#418ca9386eed10fc33e1d2bf778fb987180366b5
+Git source: git+https://github.com/longbridge/gpui-kit?rev=418ca9386eed10fc33e1d2bf778fb987180366b5#418ca9386eed10fc33e1d2bf778fb987180366b5
 License text IDs: d1b0449e5478c574, 8a9ccf144b2d5bf5
 
 gpui-macros 0.3.0
@@ -2126,7 +2126,7 @@ Declared license: MIT OR Apache-2.0
 Authors: Robert Bragg <robert@sixbynine.org>
 Source: https://github.com/jni-rs/jni-sys
 Source archive: https://crates.io/api/v1/crates/jni-sys-macros/0.4.1/download
-License text IDs: 1d85bd754b04ceec
+License text IDs: 1d85bd754b04ceec, c6596eb7be8581c1
 
 jobserver 0.1.36
 Declared license: MIT OR Apache-2.0
@@ -2308,14 +2308,14 @@ Declared license: MIT OR Apache-2.0
 Authors: Nicolas Silva <nical@fastmail.com>
 Source: https://github.com/nical/lyon
 Source archive: https://crates.io/api/v1/crates/lyon_geom/1.0.20/download
-License text IDs: 80f275e90d799911
+License text IDs: 80f275e90d799911, 216486f29671a426
 
 lyon_path 1.0.19
 Declared license: MIT OR Apache-2.0
 Authors: Nicolas Silva <nical@fastmail.com>
 Source: https://github.com/nical/lyon
 Source archive: https://crates.io/api/v1/crates/lyon_path/1.0.19/download
-License text IDs: 80f275e90d799911
+License text IDs: 80f275e90d799911, 216486f29671a426
 
 mac 0.1.1
 Declared license: MIT/Apache-2.0
@@ -2497,7 +2497,7 @@ Declared license: MIT OR Apache-2.0
 Authors: The Rust Windowing contributors
 Source: https://github.com/rust-mobile/ndk
 Source archive: https://crates.io/api/v1/crates/ndk-sys/0.6.0+11769913/download
-License text IDs: 508a77d2e7b51d98
+License text IDs: 508a77d2e7b51d98, c71d239df91726fc
 
 new_debug_unreachable 1.0.6
 Declared license: MIT
@@ -5312,20 +5312,6 @@ Source: https://github.com/esposm03/xcursor-rs
 Source archive: https://crates.io/api/v1/crates/xcursor/0.3.12/download
 License text IDs: 31dc8e96da19f1bb
 
-xim-ctext 0.3.0
-Declared license: MIT
-Authors: Riey <creeper844@gmail.com>
-Source: https://github.com/Riey/xim-rs
-Source archive: https://crates.io/api/v1/crates/xim-ctext/0.3.0/download
-License text IDs: efa1224931b98468
-
-xim-parser 0.2.2
-Declared license: MIT
-Authors: Riey <creeper844@gmail.com>
-Source: https://github.com/Riey/xim-rs
-Source archive: https://crates.io/api/v1/crates/xim-parser/0.2.2/download
-License text IDs: efa1224931b98468
-
 xkbcommon 0.8.0
 Declared license: MIT
 Authors: Remi THEBAULT <remi.thebault@gmail.com>
@@ -5506,13 +5492,6 @@ Declared license: MIT
 Authors: Riey <creeper844@gmail.com>
 Source: https://github.com/Riey/xim-rs
 Source archive: https://crates.io/api/v1/crates/zed-xim/0.3.0/download
-License text IDs: efa1224931b98468
-
-zed-xim 0.4.0-zed
-Declared license: MIT
-Authors: Riey <creeper844@gmail.com>
-Source: https://github.com/Riey/xim-rs
-Source archive: https://crates.io/api/v1/crates/zed-xim/0.4.0-zed/download
 License text IDs: efa1224931b98468
 
 zed-xim-ctext 0.3.0
