@@ -178,12 +178,12 @@ The original investigation compared four repositories. The current backend
 snapshot and comparison revisions are recorded in
 [upstream-lock.json](upstream-lock.json).
 
-* GPUI Kit: `9c586e3a6ee147841a75aed97a33dcc8f47a870f` (1.0.0).
+* GPUI Kit: `418ca9386eed10fc33e1d2bf778fb987180366b5` (1.2.0).
 * Standalone GPUI 0.3.0: `531fd5df2f7fb9c6f8406f885c5254dfa5755ba9`.
 * NiceGUI: `d0323a34fd87c51323e4fda60f6805d6fe8e329d`.
 * Flet: `0ec63ca849386be77831241f21b82a0cc8c13942`.
 
-Kit 1.0 defaults to standalone GPUI 0.3.0. The bridge uses the Kit facade
+Kit 1.2 defaults to standalone GPUI 0.3.0. The bridge uses the Kit facade
 and Kit's native HTTP adapter at the same git revision. Do not add the old
 snapshot HTTP client: it implements a different GPUI trait. `Cargo.lock`
 pins the registry versions, checksums and git sources.
@@ -205,7 +205,7 @@ than tutorials. The local clones contain the same paths.
 
 ## Verified native seam
 
-* [Kit facade and open_window](https://github.com/longbridge/gpui-kit/blob/9c586e3a6ee147841a75aed97a33dcc8f47a870f/crates/kit/src/lib.rs):
+* [Kit facade and open_window](https://github.com/longbridge/gpui-kit/blob/418ca9386eed10fc33e1d2bf778fb987180366b5/crates/kit/src/lib.rs):
   `open_window` installs Base Root and returns a task with the window handle and
   application entity. The Python bridge emits `ready` only after the task
   succeeds. Component initialization registers window state.

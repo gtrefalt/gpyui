@@ -1,5 +1,15 @@
 # Validation
 
+## Kit 1.2 upgrade (unreleased)
+
+The development backend pins GPUI Kit 1.2.0 and the native HTTP adapter at
+the same revision. Standalone GPUI remains 0.3.0. Repeat the installed-wheel
+HTTP retry and native text checks below on the exact new candidate before
+tagging; results from the previous Kit revision do not validate this upgrade.
+Also exercise Table and Tree close/reopen, and ordinary and deeply nested
+Markdown rendering. The upstream Markdown depth guard does not cover every
+HTML or parser recursion path.
+
 ## Kit 1.0 migration (unreleased)
 
 The migration pins the Kit 1.0.0 tag and uses its native HTTP adapter at the

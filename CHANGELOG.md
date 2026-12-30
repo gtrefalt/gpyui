@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Upgrade to GPUI Kit 1.2.0 and its matching native HTTP adapter while retaining
+  standalone GPUI 0.3.0. Includes upstream Table and Tree lifetime fixes, a
+  fallback for deeply nested Markdown blocks, and text and keyboard fixes.
+
 ## 0.8.1
 
 - Upgrade to GPUI Kit 0.13.0 and GPUI 0.3.16. The new Windows renderer

@@ -12,13 +12,13 @@ crate-type = ["cdylib"]
 
 [dependencies]
 pyo3 = { version = "=0.28.2", features = ["extension-module", "abi3-py312"] }
-gpui-kit = { git = "https://github.com/longbridge/gpui-kit", rev = "9c586e3a6ee147841a75aed97a33dcc8f47a870f" }
+gpui-kit = { git = "https://github.com/longbridge/gpui-kit", rev = "418ca9386eed10fc33e1d2bf778fb987180366b5" }
 async-channel = "=2.5.0"
 serde = { version = "=1.0.228", features = ["derive"] }
 serde_json = "=1.0.149"
 jiff = "1.0"
 base64 = "=0.22.1"
-reqwest_client = { package = "gpui-kit-native-http", git = "https://github.com/longbridge/gpui-kit", rev = "9c586e3a6ee147841a75aed97a33dcc8f47a870f" }
+reqwest_client = { package = "gpui-kit-native-http", git = "https://github.com/longbridge/gpui-kit", rev = "418ca9386eed10fc33e1d2bf778fb987180366b5" }
 
 [profile.dev]
 debug = 0
