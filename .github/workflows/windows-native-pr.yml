@@ -10,6 +10,7 @@ on:
       - pyproject.toml
       - 'src/**'
       - 'tests/native_smoke.py'
+      - 'tests/native_windows_text.py'
       - 'tests/image_helpers.py'
       - 'scripts/wheel-ci.py'
       - '.github/workflows/windows-native-pr.yml'
@@ -51,11 +52,31 @@ jobs:
           MATURIN=$(python -c 'import tomllib; print(next(x for x in tomllib.load(open("pyproject.toml", "rb"))["build-system"]["requires"] if x.startswith("maturin==")))')
           uvx --from "$MATURIN" maturin build --release --locked --strip --target x86_64-pc-windows-msvc --out dist --interpreter python
       - name: Verify and install the wheel without rebuilding
+        id: install
         run: |
           python scripts/wheel-ci.py check
           python scripts/wheel-ci.py install
+      - name: Save the tested Windows wheel for manual validation
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-candidate-wheel-${{ github.event.pull_request.head.sha }}
+          path: dist/*.whl
+          if-no-files-found: error
+          retention-days: 7
       - name: Check native window and HTTP image handling
         run: python scripts/wheel-ci.py native
+      - name: Check Windows text, exact clipboard and native components on the installed wheel
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: |
+          uv pip install --python .venv/Scripts/python.exe pillow==12.2.0
+          .venv/Scripts/python.exe -X utf8 tests/native_windows_text.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-text-${{ github.event.pull_request.head.sha }}
+          path: artifacts/windows-text/
+          if-no-files-found: ignore
+          retention-days: 7
       - uses: actions/upload-artifact@v4
         if: always()
         with:
